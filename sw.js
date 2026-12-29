@@ -1,5 +1,5 @@
-const CACHE = 'pik-v9';
-const INTI = ['./', 'index.html', 'style.css', 'app.js', 'katalog.js', 'cari.js', 'harian.js', 'jurnal.js', 'tata.js',
+const CACHE = 'pik-v10';
+const INTI = ['./', 'index.html', 'style.css', 'app.js', 'katalog.js', 'cari.js', 'harian.js', 'jurnal.js', 'fokus.js', 'tata.js',
   'data/dokumen.json', 'data/kamus.json', 'data/liturgi.json'];
 
 self.addEventListener('install', e => {
