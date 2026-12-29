@@ -1,0 +1,27 @@
+name: Perbarui kalender liturgi
+
+on:
+  workflow_dispatch:        # tombol "Run workflow"
+  schedule:
+    - cron: '0 1 20 * *'    # tiap tanggal 20
+
+permissions:
+  contents: write
+  pages: write
+
+jobs:
+  perbarui:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 update_liturgi.py
+      - name: Simpan bila ada perubahan
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet; then echo "Tidak ada data baru"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Perbarui kalender liturgi"
+          git push
+          gh api -X POST "repos/${{ github.repository }}/pages/builds"

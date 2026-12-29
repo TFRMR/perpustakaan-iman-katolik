@@ -67,8 +67,9 @@
   tampilkan('Ayat pilihan hari ini', SEMUA[hari % SEMUA.length], ayatAcak);
 
   // ---------- Bacaan menurut kalender liturgi ----------
-  const WARNA = { p: ['putih', '#e9e2cc'], m: ['merah', '#b3413a'], h: ['hijau', '#4f9a6b'], u: ['ungu', '#7b5ea7'] };
-  const KITAB = { Mzm: 'Mazmur', Mat: 'Matius', Mrk: 'Markus', Luk: 'Lukas', Yoh: 'Yohanes', '1Yoh': '1 Yohanes', Yes: 'Yesaya', Bil: 'Bilangan', Gal: 'Galatia', Ef: 'Efesus', Ibr: 'Ibrani', '1Sam': '1 Samuel', '1Kor': '1 Korintus', Yun: 'Yunus', Kis: 'Kisah Para Rasul', Ul: 'Ulangan' };
+  const WARNA = { p: ['putih', '#e9e2cc'], m: ['merah', '#b3413a'], h: ['hijau', '#4f9a6b'], u: ['ungu', '#7b5ea7'], r: ['rose', '#c9788a'] };
+  const KITAB = Object.fromEntries('Kej=Kejadian,Kel=Keluaran,Im=Imamat,Bil=Bilangan,Ul=Ulangan,Yos=Yosua,Hak=Hakim-hakim,Rut=Rut,1Sam=1 Samuel,2Sam=2 Samuel,1Raj=1 Raja-raja,2Raj=2 Raja-raja,1Taw=1 Tawarikh,2Taw=2 Tawarikh,Ezr=Ezra,Neh=Nehemia,Tob=Tobit,Ydt=Yudit,Est=Ester,1Mak=1 Makabe,2Mak=2 Makabe,Ayb=Ayub,Mzm=Mazmur,Ams=Amsal,Pkh=Pengkhotbah,Kid=Kidung Agung,Keb=Kebijaksanaan Salomo,Sir=Yesus bin Sirakh,Yes=Yesaya,Yer=Yeremia,Rat=Ratapan,Bar=Barukh,Yeh=Yehezkiel,Dan=Daniel,Hos=Hosea,Yl=Yoel,Am=Amos,Ob=Obaja,Yun=Yunus,Mi=Mikha,Nah=Nahum,Hab=Habakuk,Zef=Zefanya,Hag=Hagai,Za=Zakharia,Mal=Maleakhi,Mat=Matius,Mrk=Markus,Luk=Lukas,Yoh=Yohanes,Kis=Kisah Para Rasul,Rm=Roma,1Kor=1 Korintus,2Kor=2 Korintus,Gal=Galatia,Ef=Efesus,Flp=Filipi,Kol=Kolose,1Tes=1 Tesalonika,2Tes=2 Tesalonika,1Tim=1 Timotius,2Tim=2 Timotius,Tit=Titus,Flm=Filemon,Ibr=Ibrani,Yak=Yakobus,1Ptr=1 Petrus,2Ptr=2 Petrus,1Yoh=1 Yohanes,2Yoh=2 Yohanes,3Yoh=3 Yohanes,Yud=Yudas,Why=Wahyu'
+    .split(',').map(x => x.split('=')));
   const RENUNG = ['Kata mana yang paling menyentuhku hari ini?', 'Apa satu hal kecil yang bisa kulakukan hari ini?', 'Untuk siapa aku ingin berdoa setelah membaca ini?', 'Di mana aku melihat kebaikan Tuhan hari ini?', 'Apa yang perlu kulepaskan hari ini?'];
 
   // "1Yoh 3:22-4:6" atau "Mat 4:12-17,23-25" menjadi daftar ayat
@@ -140,8 +141,26 @@
     }
 
     tanggal.onchange = gambar;
+    const perbarui = buat('button', 'Perbarui data', 'kecil');
+    perbarui.onclick = async () => {
+      perbarui.textContent = 'Memeriksa…';
+      try {
+        const cek = await fetch('data/liturgi.json?cek=' + Date.now(), { cache: 'no-store' });
+        if (!cek.ok) throw new Error();
+        const baru = await cek.json();
+        for (const nama of await caches.keys())
+          if (nama.startsWith('pik-')) await (await caches.open(nama)).delete('data/liturgi.json');
+        await fetch('data/liturgi.json', { cache: 'reload' });
+        Object.assign(semua, baru);
+        gambar();
+        perbarui.textContent = `Sudah terbaru, sampai ${Object.keys(semua).sort().pop()}`;
+      } catch (e) {
+        perbarui.textContent = 'Gagal, periksa internet';
+      }
+    };
     panel.append(buat('small', 'Bacaan Liturgi '), tanggal, isiHari,
-      buat('small', 'Rujukan dari kalender doakatolik.id. Cocokkan dengan kalender resmi Gereja.'));
+      buat('small', 'Rujukan dari kalender doakatolik.id. Cocokkan dengan kalender resmi Gereja.'), buat('br'),
+      buat('small', `Data tersedia sampai ${Object.keys(semua).sort().pop()} `), perbarui);
     kotak.prepend(panel);
     gambar();
   }
