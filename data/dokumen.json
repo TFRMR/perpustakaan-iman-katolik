@@ -1,0 +1,589 @@
+[
+ {
+  "kategori": "1. Kitab Suci",
+  "isi": [
+   {
+    "judul": "Alkitab Katolik",
+    "ket": "73 kitab, ada di tab Kitab Suci"
+   }
+  ]
+ },
+ {
+  "kategori": "2. Konsili Ekumenis",
+  "isi": [
+   {
+    "judul": "Nicea I",
+    "ket": "325",
+    "kelompok": "21 konsili"
+   },
+   {
+    "judul": "Konstantinopel I",
+    "ket": "381",
+    "kelompok": "21 konsili"
+   },
+   {
+    "judul": "Efesus",
+    "ket": "431",
+    "kelompok": "21 konsili"
+   },
+   {
+    "judul": "Khalsedon",
+    "ket": "451",
+    "kelompok": "21 konsili"
+   },
+   {
+    "judul": "Konstantinopel II",
+    "ket": "553",
+    "kelompok": "21 konsili"
+   },
+   {
+    "judul": "Konstantinopel III",
+    "ket": "680–681",
+    "kelompok": "21 konsili"
+   },
+   {
+    "judul": "Nicea II",
+    "ket": "787",
+    "kelompok": "21 konsili"
+   },
+   {
+    "judul": "Konstantinopel IV",
+    "ket": "869–870",
+    "kelompok": "21 konsili"
+   },
+   {
+    "judul": "Lateran I",
+    "ket": "1123",
+    "kelompok": "21 konsili"
+   },
+   {
+    "judul": "Lateran II",
+    "ket": "1139",
+    "kelompok": "21 konsili"
+   },
+   {
+    "judul": "Lateran III",
+    "ket": "1179",
+    "kelompok": "21 konsili"
+   },
+   {
+    "judul": "Lateran IV",
+    "ket": "1215",
+    "kelompok": "21 konsili"
+   },
+   {
+    "judul": "Lyon I",
+    "ket": "1245",
+    "kelompok": "21 konsili"
+   },
+   {
+    "judul": "Lyon II",
+    "ket": "1274",
+    "kelompok": "21 konsili"
+   },
+   {
+    "judul": "Vienne",
+    "ket": "1311–1312",
+    "kelompok": "21 konsili"
+   },
+   {
+    "judul": "Konstanz",
+    "ket": "1414–1418",
+    "kelompok": "21 konsili"
+   },
+   {
+    "judul": "Florence",
+    "ket": "1431–1445",
+    "kelompok": "21 konsili"
+   },
+   {
+    "judul": "Lateran V",
+    "ket": "1512–1517",
+    "kelompok": "21 konsili"
+   },
+   {
+    "judul": "Trente",
+    "ket": "1545–1563",
+    "kelompok": "21 konsili"
+   },
+   {
+    "judul": "Vatikan I",
+    "ket": "1869–1870",
+    "kelompok": "21 konsili"
+   },
+   {
+    "judul": "Vatikan II",
+    "ket": "1962–1965",
+    "kelompok": "21 konsili"
+   },
+   {
+    "judul": "Dei Verbum",
+    "ket": "Konstitusi dogmatis, 1965",
+    "kelompok": "Dokumen Vatikan II"
+   },
+   {
+    "judul": "Sacrosanctum Concilium",
+    "ket": "Konstitusi liturgi, 1963",
+    "kelompok": "Dokumen Vatikan II"
+   }
+  ]
+ },
+ {
+  "kategori": "3. Dokumen Paus",
+  "isi": [
+   {
+    "judul": "Pastor Bonus",
+    "ket": "1988, sudah digantikan Praedicate Evangelium",
+    "kelompok": "Konstitusi apostolik"
+   },
+   {
+    "judul": "Praedicate Evangelium",
+    "ket": "2022",
+    "kelompok": "Konstitusi apostolik"
+   },
+   {
+    "judul": "Pascite Gregem Dei",
+    "ket": "2021",
+    "kelompok": "Konstitusi apostolik"
+   },
+   {
+    "judul": "Ex Corde Ecclesiae",
+    "ket": "1990",
+    "kelompok": "Konstitusi apostolik"
+   },
+   {
+    "judul": "Rerum Novarum",
+    "ket": "1891",
+    "kelompok": "Ensiklik Paus Leo XIII"
+   },
+   {
+    "judul": "Mystici Corporis Christi",
+    "ket": "1943",
+    "kelompok": "Ensiklik Paus Pius XII"
+   },
+   {
+    "judul": "Mediator Dei",
+    "ket": "1947",
+    "kelompok": "Ensiklik Paus Pius XII"
+   },
+   {
+    "judul": "Mater et Magistra",
+    "ket": "1961",
+    "kelompok": "Ensiklik Paus Yohanes XXIII"
+   },
+   {
+    "judul": "Pacem in Terris",
+    "ket": "1963",
+    "kelompok": "Ensiklik Paus Yohanes XXIII"
+   },
+   {
+    "judul": "Mysterium Fidei",
+    "ket": "1965",
+    "kelompok": "Ensiklik Paus Paulus VI"
+   },
+   {
+    "judul": "Humanae Vitae",
+    "ket": "1968",
+    "kelompok": "Ensiklik Paus Paulus VI"
+   },
+   {
+    "judul": "Redemptor Hominis",
+    "ket": "1979",
+    "kelompok": "Ensiklik Paus Yohanes Paulus II"
+   },
+   {
+    "judul": "Veritatis Splendor",
+    "ket": "1993",
+    "kelompok": "Ensiklik Paus Yohanes Paulus II"
+   },
+   {
+    "judul": "Evangelium Vitae",
+    "ket": "1995",
+    "kelompok": "Ensiklik Paus Yohanes Paulus II"
+   },
+   {
+    "judul": "Fides et Ratio",
+    "ket": "1998",
+    "kelompok": "Ensiklik Paus Yohanes Paulus II"
+   },
+   {
+    "judul": "Deus Caritas Est",
+    "ket": "2005",
+    "kelompok": "Ensiklik Paus Benediktus XVI"
+   },
+   {
+    "judul": "Spe Salvi",
+    "ket": "2007",
+    "kelompok": "Ensiklik Paus Benediktus XVI"
+   },
+   {
+    "judul": "Caritas in Veritate",
+    "ket": "2009",
+    "kelompok": "Ensiklik Paus Benediktus XVI"
+   },
+   {
+    "judul": "Lumen Fidei",
+    "ket": "2013, melanjutkan karya Benediktus XVI",
+    "kelompok": "Ensiklik Paus Fransiskus"
+   },
+   {
+    "judul": "Laudato Si’",
+    "ket": "2015",
+    "kelompok": "Ensiklik Paus Fransiskus"
+   },
+   {
+    "judul": "Fratelli Tutti",
+    "ket": "2020",
+    "kelompok": "Ensiklik Paus Fransiskus"
+   },
+   {
+    "judul": "Dilexit Nos",
+    "ket": "2024",
+    "kelompok": "Ensiklik Paus Fransiskus"
+   },
+   {
+    "judul": "Magnifica Humanitas",
+    "ket": "2026",
+    "kelompok": "Ensiklik Paus Leo XIV"
+   },
+   {
+    "judul": "Evangelii Nuntiandi",
+    "ket": "1975",
+    "kelompok": "Anjuran apostolik"
+   },
+   {
+    "judul": "Familiaris Consortio",
+    "ket": "1981",
+    "kelompok": "Anjuran apostolik"
+   },
+   {
+    "judul": "Christifideles Laici",
+    "ket": "1988",
+    "kelompok": "Anjuran apostolik"
+   },
+   {
+    "judul": "Amoris Laetitia",
+    "ket": "2016",
+    "kelompok": "Anjuran apostolik"
+   },
+   {
+    "judul": "Gaudete et Exsultate",
+    "ket": "2018",
+    "kelompok": "Anjuran apostolik"
+   },
+   {
+    "judul": "Querida Amazonia",
+    "ket": "2020",
+    "kelompok": "Anjuran apostolik"
+   },
+   {
+    "judul": "Dilexi Te",
+    "ket": "2025",
+    "kelompok": "Anjuran apostolik"
+   },
+   {
+    "judul": "Summorum Pontificum",
+    "ket": "2007, sebagian besar dicabut oleh Traditionis Custodes",
+    "kelompok": "Motu proprio"
+   },
+   {
+    "judul": "Spiritus Domini",
+    "ket": "2021",
+    "kelompok": "Motu proprio"
+   },
+   {
+    "judul": "Traditionis Custodes",
+    "ket": "2021",
+    "kelompok": "Motu proprio"
+   }
+  ]
+ },
+ {
+  "kategori": "4. Katekismus",
+  "isi": [
+   {
+    "judul": "Katekismus Gereja Katolik"
+   },
+   {
+    "judul": "Kompendium KGK"
+   },
+   {
+    "judul": "Katekismus Romawi (Tridentin)"
+   },
+   {
+    "judul": "Youcat"
+   },
+   {
+    "judul": "Docat"
+   },
+   {
+    "judul": "Katekismus daerah (KWI dan lainnya)"
+   }
+  ]
+ },
+ {
+  "kategori": "5. Doktrin dan Dogma",
+  "isi": [
+   {
+    "judul": "Syahadat Nicea-Konstantinopel"
+   },
+   {
+    "judul": "Syahadat Athanasius"
+   },
+   {
+    "judul": "Maria Dikandung Tanpa Noda"
+   },
+   {
+    "judul": "Maria Diangkat ke Surga"
+   },
+   {
+    "judul": "Dogma Kristologi"
+   },
+   {
+    "judul": "Dogma Ekaristi"
+   },
+   {
+    "judul": "Ajaran Ex Cathedra"
+   },
+   {
+    "judul": "Daftar dogma menurut Ludwig Ott"
+   }
+  ]
+ },
+ {
+  "kategori": "6. Liturgi",
+  "isi": [
+   {
+    "judul": "Missale Romanum"
+   },
+   {
+    "judul": "Liturgia Horarum (Brevir)"
+   },
+   {
+    "judul": "Kalender Liturgi"
+   },
+   {
+    "judul": "Tata Cara Baptis"
+   },
+   {
+    "judul": "Tata Cara Perkawinan"
+   },
+   {
+    "judul": "Tata Cara Tahbisan"
+   },
+   {
+    "judul": "Tata Cara Pemakaman"
+   },
+   {
+    "judul": "Pedoman Umum Misale Romawi"
+   },
+   {
+    "judul": "Caeremoniale Episcoporum"
+   }
+  ]
+ },
+ {
+  "kategori": "7. Hukum Gereja",
+  "isi": [
+   {
+    "judul": "Kitab Hukum Kanonik",
+    "ket": "1983"
+   },
+   {
+    "judul": "Kanon Gereja-Gereja Timur (CCEO)",
+    "ket": "1990"
+   },
+   {
+    "judul": "Kitab Hukum Kanonik lama",
+    "ket": "1917, referensi sejarah"
+   },
+   {
+    "judul": "Pedoman pastoral para uskup"
+   },
+   {
+    "judul": "Instruksi Dikasteri"
+   }
+  ]
+ },
+ {
+  "kategori": "8. Ajaran Sosial Gereja",
+  "isi": [
+   {
+    "judul": "Kompendium Ajaran Sosial Gereja"
+   },
+   {
+    "judul": "Rerum Novarum",
+    "ket": "1891"
+   },
+   {
+    "judul": "Mater et Magistra",
+    "ket": "1961"
+   },
+   {
+    "judul": "Populorum Progressio",
+    "ket": "1967"
+   },
+   {
+    "judul": "Laborem Exercens",
+    "ket": "1981"
+   },
+   {
+    "judul": "Centesimus Annus",
+    "ket": "1991"
+   }
+  ]
+ },
+ {
+  "kategori": "9. Dokumen Dikasteri (dulu Kongregasi)",
+  "isi": [
+   {
+    "judul": "Donum Vitae",
+    "ket": "1987",
+    "kelompok": "Ajaran Iman"
+   },
+   {
+    "judul": "Dominus Iesus",
+    "ket": "2000",
+    "kelompok": "Ajaran Iman"
+   },
+   {
+    "judul": "Dignitas Personae",
+    "ket": "2008",
+    "kelompok": "Ajaran Iman"
+   },
+   {
+    "judul": "Inaestimabile Donum",
+    "ket": "1980",
+    "kelompok": "Ibadat dan Sakramen"
+   },
+   {
+    "judul": "Redemptionis Sacramentum",
+    "ket": "2004",
+    "kelompok": "Ibadat dan Sakramen"
+   },
+   {
+    "judul": "Humana Communitas",
+    "ket": "Surat Paus Fransiskus kepada Akademi Kepausan untuk Kehidupan, 2019",
+    "kelompok": "Lainnya"
+   },
+   {
+    "judul": "Dokumen Evangelisasi",
+    "kelompok": "Lainnya"
+   },
+   {
+    "judul": "Dokumen Klerus",
+    "kelompok": "Lainnya"
+   },
+   {
+    "judul": "Dokumen Awam dan Keluarga",
+    "kelompok": "Lainnya"
+   }
+  ]
+ },
+ {
+  "kategori": "10. Rohani Klasik",
+  "isi": [
+   {
+    "judul": "Mengikuti Jejak Kristus",
+    "ket": "Imitatio Christi"
+   },
+   {
+    "judul": "Pengakuan-Pengakuan",
+    "ket": "St. Agustinus"
+   },
+   {
+    "judul": "Summa Theologiae",
+    "ket": "St. Thomas Aquinas"
+   },
+   {
+    "judul": "Malam Gelap Jiwa",
+    "ket": "St. Yohanes dari Salib"
+   },
+   {
+    "judul": "Puri Batin",
+    "ket": "St. Teresa Avila"
+   },
+   {
+    "judul": "Filotea",
+    "ket": "St. Fransiskus de Sales"
+   },
+   {
+    "judul": "Buku Harian",
+    "ket": "St. Faustina"
+   }
+  ]
+ },
+ {
+  "kategori": "11. Katekese Modern",
+  "isi": [
+   {
+    "judul": "Youcat"
+   },
+   {
+    "judul": "Docat"
+   },
+   {
+    "judul": "Youcat Bible"
+   },
+   {
+    "judul": "Youcat for Kids"
+   }
+  ]
+ },
+ {
+  "kategori": "12. Martir dan Orang Kudus",
+  "isi": [
+   {
+    "judul": "Martyrologium Romanum"
+   },
+   {
+    "judul": "Vitae Sanctorum"
+   },
+   {
+    "judul": "Biografi Santo-Santa"
+   }
+  ]
+ },
+ {
+  "kategori": "13. Lainnya",
+  "isi": [
+   {
+    "judul": "Ritus Eksorsisme resmi"
+   },
+   {
+    "judul": "St. Ignatius dari Antiokhia",
+    "kelompok": "Bapa Gereja"
+   },
+   {
+    "judul": "St. Ireneus",
+    "kelompok": "Bapa Gereja"
+   },
+   {
+    "judul": "St. Athanasius",
+    "kelompok": "Bapa Gereja"
+   },
+   {
+    "judul": "St. Leo Agung",
+    "kelompok": "Bapa Gereja"
+   },
+   {
+    "judul": "St. Gregorius",
+    "kelompok": "Bapa Gereja"
+   },
+   {
+    "judul": "St. Agustinus",
+    "kelompok": "Bapa Gereja"
+   }
+  ]
+ },
+ {
+  "kategori": "Contoh pembaca",
+  "isi": [
+   {
+    "judul": "Dokumen Contoh",
+    "ket": "Untuk mencoba fitur, hapus kalau sudah ada dokumen asli",
+    "berkas": "contoh.json"
+   }
+  ]
+ }
+]

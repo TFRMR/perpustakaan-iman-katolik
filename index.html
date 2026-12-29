@@ -9,17 +9,32 @@
 <body>
   <header>
     <h1>Perpustakaan Iman Katolik</h1>
-    <button id="tema">Terang / Gelap</button>
+    <button id="tema">Senja / Malam</button>
   </header>
-  <nav>
-    <select id="kitab" aria-label="Kitab"></select>
-    <select id="pasal" aria-label="Pasal"></select>
-    <form id="cari">
-      <input id="kata" placeholder="Cari kata, mis. takut">
-      <button>Cari</button>
-    </form>
-  </nav>
-  <main id="isi">Memuat…</main>
+  <div class="tab">
+    <button id="tab-kitab" aria-pressed="true">Kitab Suci</button>
+    <button id="tab-dokumen" aria-pressed="false">Dokumen Gereja</button>
+  </div>
+  <section id="ruang-kitab">
+    <nav>
+      <select id="kitab" aria-label="Kitab"></select>
+      <select id="pasal" aria-label="Pasal"></select>
+      <form id="cari">
+        <input id="kata" placeholder="Cari kata, mis. takut">
+        <button>Cari</button>
+      </form>
+    </nav>
+    <main id="isi">Memuat…</main>
+  </section>
+  <section id="ruang-dokumen" hidden>
+    <div id="katalog">
+      <input id="cari-dok" type="search" placeholder="Cari judul, mis. Vatikan atau Laudato">
+      <div id="daftar-dok">Memuat…</div>
+    </div>
+    <div id="pembaca" hidden></div>
+  </section>
+  <footer><small>Prakarsa pribadi, bukan situs resmi Gereja Katolik. Teks yang tayang saat ini hanya contoh.</small></footer>
   <script src="app.js"></script>
+  <script src="katalog.js"></script>
 </body>
 </html>

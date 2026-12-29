@@ -1,0 +1,25 @@
+{
+ "judul": "Dokumen Contoh",
+ "bagian": [
+  {
+   "no": 1,
+   "teks": "Ini paragraf contoh nomor 1 untuk mencoba pencarian dan tombol salin."
+  },
+  {
+   "no": 2,
+   "teks": "Ini paragraf contoh nomor 2 untuk mencoba pencarian dan tombol salin."
+  },
+  {
+   "no": 3,
+   "teks": "Ini paragraf contoh nomor 3 untuk mencoba pencarian dan tombol salin."
+  },
+  {
+   "no": 4,
+   "teks": "Ini paragraf contoh nomor 4 untuk mencoba pencarian dan tombol salin."
+  },
+  {
+   "no": 5,
+   "teks": "Ini paragraf contoh nomor 5 untuk mencoba pencarian dan tombol salin."
+  }
+ ]
+}
