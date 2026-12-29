@@ -1,0 +1,26 @@
+const CACHE = 'pik-v1';
+const INTI = ['./', 'index.html', 'style.css', 'app.js'];
+
+self.addEventListener('install', e => {
+  e.waitUntil(caches.open(CACHE).then(c => c.addAll(INTI)).then(() => self.skipWaiting()));
+});
+
+self.addEventListener('activate', e => {
+  e.waitUntil(caches.keys()
+    .then(k => Promise.all(k.filter(n => n.startsWith('pik-') && n !== CACHE).map(n => caches.delete(n))))
+    .then(() => self.clients.claim()));
+});
+
+// Tampilkan dari simpanan, lalu perbarui diam-diam
+self.addEventListener('fetch', e => {
+  if (e.request.method !== 'GET' || new URL(e.request.url).origin !== location.origin) return;
+  e.respondWith(caches.open(CACHE).then(async c => {
+    const ada = await c.match(e.request);
+    const baru = fetch(e.request).then(async r => {
+      if (r.ok) await c.put(e.request, r.clone());
+      return r;
+    });
+    if (ada) { e.waitUntil(baru.catch(() => {})); return ada; }
+    return baru;
+  }));
+});

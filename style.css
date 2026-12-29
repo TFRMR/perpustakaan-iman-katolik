@@ -1,0 +1,7 @@
+:root { --latar: #faf7f0; --teks: #2b2620; }
+:root[data-tema="gelap"] { --latar: #171512; --teks: #e8e1d5; color-scheme: dark; }
+body { max-width: 42rem; margin: auto; padding: 1rem; background: var(--latar);
+       color: var(--teks); font: 1.1rem/1.7 Georgia, serif; }
+nav, form { display: flex; flex-wrap: wrap; gap: .5rem; }
+select, input, button { font: inherit; padding: .3rem .6rem; }
+sup { margin-right: .3rem; opacity: .6; }
