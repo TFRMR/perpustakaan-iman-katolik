@@ -1,8 +1,11 @@
-const CACHE = 'pik-v5';
-const INTI = ['./', 'index.html', 'style.css', 'app.js', 'cari.js', 'data/kamus.json', 'katalog.js', 'data/dokumen.json'];
+const CACHE = 'pik-v7';
+const INTI = ['./', 'index.html', 'style.css', 'app.js', 'katalog.js', 'cari.js', 'harian.js', 'jurnal.js',
+  'data/dokumen.json', 'data/kamus.json', 'data/liturgi.json'];
 
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(CACHE).then(c => c.addAll(INTI)).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(CACHE)
+    .then(c => Promise.all(INTI.map(u => c.add(u).catch(() => {}))))
+    .then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', e => {
