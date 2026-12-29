@@ -60,7 +60,11 @@
     if (dok.ket) nama.append(el('small', dok.ket));
     if (dok.ringkasan) nama.append(el('small', dok.ringkasan));
     div.append(nama);
-    if (dok.berkas) {
+        if (dok.judul === 'Alkitab Katolik') {
+      const b = el('button', 'Ada di tab Kitab Suci', 'kecil');
+      b.onclick = () => { pilihRuang('kitab'); scrollTo(0, 0); };
+      div.append(b);
+    } else if (dok.berkas) {
       const b = el('button', 'Baca', 'kecil');
       b.onclick = () => buka(dok);
       div.append(b);
