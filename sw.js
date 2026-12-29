@@ -1,5 +1,5 @@
-const CACHE = 'pik-v4';
-const INTI = ['./', 'index.html', 'style.css', 'app.js', 'katalog.js', 'data/dokumen.json'];
+const CACHE = 'pik-v5';
+const INTI = ['./', 'index.html', 'style.css', 'app.js', 'cari.js', 'data/kamus.json', 'katalog.js', 'data/dokumen.json'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(INTI)).then(() => self.skipWaiting()));
