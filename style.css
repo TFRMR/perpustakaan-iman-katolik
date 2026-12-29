@@ -1,7 +1,91 @@
-:root { --latar: #faf7f0; --teks: #2b2620; }
-:root[data-tema="gelap"] { --latar: #171512; --teks: #e8e1d5; color-scheme: dark; }
-body { max-width: 42rem; margin: auto; padding: 1rem; background: var(--latar);
-       color: var(--teks); font: 1.1rem/1.7 Georgia, serif; }
-nav, form { display: flex; flex-wrap: wrap; gap: .5rem; }
-select, input, button { font: inherit; padding: .3rem .6rem; }
-sup { margin-right: .3rem; opacity: .6; }
+/* Senja Menoreh: hutan basah, emas, dan perbukitan */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Lora:wght@400;500&display=swap');
+
+:root {
+  --langit: #123428;
+  --dasar: #0b2119;
+  --panel: rgba(233, 226, 204, .06);
+  --teks: #ece5cf;
+  --redup: #a9b8a4;
+  --emas: #d9b25a;
+  --garis: rgba(217, 178, 90, .35);
+  --judul: 'Cormorant Garamond', Georgia, serif;
+  color-scheme: dark;
+}
+:root[data-tema="gelap"] {
+  --langit: #07130f;
+  --dasar: #050d0a;
+  --teks: #d8d3c0;
+  --redup: #849383;
+}
+
+* { box-sizing: border-box; }
+
+html {
+  min-height: 100%;
+  background:
+    radial-gradient(120% 45% at 50% 100%, rgba(196, 122, 52, .38), transparent 70%) fixed,
+    linear-gradient(var(--dasar), var(--langit)) fixed;
+}
+
+body {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 1.5rem 1.2rem 9rem;
+  color: var(--teks);
+  font: 1.08rem/1.85 'Lora', Georgia, serif;
+}
+
+/* Siluet perbukitan di dasar layar */
+body::after {
+  content: "";
+  position: fixed;
+  left: 0; right: 0; bottom: 0;
+  height: 18vh;
+  z-index: -1;
+  pointer-events: none;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 200' preserveAspectRatio='none'%3E%3Cpath fill='%23143a2b' d='M0 115C80 115 110 60 200 60S330 110 420 100 520 40 620 40 760 115 860 110 960 55 1060 55 1140 95 1200 95V200H0Z'/%3E%3Cpath fill='%23081a13' d='M0 160C90 160 140 120 240 120S390 160 480 150 590 110 700 110 830 165 930 155 1040 120 1120 120 1180 135 1200 135V200H0Z'/%3E%3C/svg%3E") center bottom / 100% 100% no-repeat;
+}
+
+header {
+  text-align: center;
+  padding-bottom: 1.2rem;
+  border-bottom: 1px solid var(--garis);
+}
+header::before { content: "✝"; color: var(--emas); font-size: 1.4rem; }
+
+h1, h2, h3 { font-family: var(--judul); line-height: 1.25; }
+h1 { margin: .2rem 0 .8rem; font-size: clamp(1.9rem, 7vw, 2.7rem); color: var(--emas); }
+h2 { margin: 2rem 0 1rem; font-size: 2rem; text-align: center; color: var(--emas); }
+h3 { margin: 2rem 0 .6rem; font-size: 1.35rem; font-style: italic; color: var(--redup); }
+
+nav { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1.2rem; }
+nav select { flex: 1 1 10rem; }
+form { display: flex; gap: .6rem; flex: 1 1 100%; }
+input { flex: 1; min-width: 0; }
+
+select, input, button {
+  font: inherit;
+  font-size: 1rem;
+  color: var(--teks);
+  background: var(--panel);
+  border: 1px solid var(--garis);
+  border-radius: 8px;
+  padding: .55rem .8rem;
+}
+option { background: #0f2a20; color: #ece5cf; }
+input::placeholder { color: var(--redup); }
+button { cursor: pointer; color: var(--emas); }
+form button { background: var(--emas); color: #10241b; font-weight: 500; }
+#tema { font-size: .85rem; padding: .25rem .9rem; border-radius: 99px; }
+:focus-visible { outline: 2px solid var(--emas); outline-offset: 2px; }
+
+sup { margin-right: .4rem; color: var(--emas); font-size: .7em; }
+
+footer {
+  margin-top: 3rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--garis);
+  text-align: center;
+  color: var(--redup);
+}
