@@ -4,7 +4,8 @@
   "isi": [
    {
     "judul": "Alkitab Katolik",
-    "ket": "73 kitab, ada di tab Kitab Suci"
+    "ket": "73 kitab, ada di tab Kitab Suci",
+    "ringkasan": "Kitab Suci Gereja Katolik, 73 kitab."
    }
   ]
  },
@@ -14,117 +15,146 @@
    {
     "judul": "Nicea I",
     "ket": "325",
-    "kelompok": "21 konsili"
+    "kelompok": "21 konsili",
+    "ringkasan": "Menegaskan keilahian Putra melawan Arianisme dan merumuskan syahadat awal."
    },
    {
     "judul": "Konstantinopel I",
     "ket": "381",
-    "kelompok": "21 konsili"
+    "kelompok": "21 konsili",
+    "ringkasan": "Menegaskan keilahian Roh Kudus dan melengkapi syahadat."
    },
    {
     "judul": "Efesus",
     "ket": "431",
-    "kelompok": "21 konsili"
+    "kelompok": "21 konsili",
+    "ringkasan": "Mengakui Maria sebagai Bunda Allah (Theotokos)."
    },
    {
     "judul": "Khalsedon",
     "ket": "451",
-    "kelompok": "21 konsili"
+    "kelompok": "21 konsili",
+    "ringkasan": "Kristus satu pribadi dalam dua kodrat, ilahi dan manusiawi."
    },
    {
     "judul": "Konstantinopel II",
     "ket": "553",
-    "kelompok": "21 konsili"
+    "kelompok": "21 konsili",
+    "ringkasan": "Meneguhkan ajaran kristologi dan menolak Tiga Bab."
    },
    {
     "judul": "Konstantinopel III",
     "ket": "680–681",
-    "kelompok": "21 konsili"
+    "kelompok": "21 konsili",
+    "ringkasan": "Kristus memiliki dua kehendak, ilahi dan manusiawi."
    },
    {
     "judul": "Nicea II",
     "ket": "787",
-    "kelompok": "21 konsili"
+    "kelompok": "21 konsili",
+    "ringkasan": "Membela penghormatan terhadap ikon dan gambar suci."
    },
    {
     "judul": "Konstantinopel IV",
     "ket": "869–870",
-    "kelompok": "21 konsili"
+    "kelompok": "21 konsili",
+    "ringkasan": "Menangani perkara Patriark Photius."
    },
    {
     "judul": "Lateran I",
     "ket": "1123",
-    "kelompok": "21 konsili"
+    "kelompok": "21 konsili",
+    "ringkasan": "Meneguhkan penyelesaian sengketa pelantikan uskup."
    },
    {
     "judul": "Lateran II",
     "ket": "1139",
-    "kelompok": "21 konsili"
+    "kelompok": "21 konsili",
+    "ringkasan": "Pembaruan disiplin klerus dan mengakhiri perpecahan kepausan."
    },
    {
     "judul": "Lateran III",
     "ket": "1179",
-    "kelompok": "21 konsili"
+    "kelompok": "21 konsili",
+    "ringkasan": "Mengatur pemilihan Paus dengan dua pertiga suara kardinal."
    },
    {
     "judul": "Lateran IV",
     "ket": "1215",
-    "kelompok": "21 konsili"
+    "kelompok": "21 konsili",
+    "ringkasan": "Memakai istilah transubstansiasi serta mewajibkan pengakuan dosa dan komuni tahunan."
    },
    {
     "judul": "Lyon I",
     "ket": "1245",
-    "kelompok": "21 konsili"
+    "kelompok": "21 konsili",
+    "ringkasan": "Membahas perselisihan dengan Kaisar Frederik II."
    },
    {
     "judul": "Lyon II",
     "ket": "1274",
-    "kelompok": "21 konsili"
+    "kelompok": "21 konsili",
+    "ringkasan": "Upaya persatuan dengan Gereja Timur dan aturan konklaf."
    },
    {
     "judul": "Vienne",
     "ket": "1311–1312",
-    "kelompok": "21 konsili"
+    "kelompok": "21 konsili",
+    "ringkasan": "Membubarkan Ordo Kenisah."
    },
    {
     "judul": "Konstanz",
     "ket": "1414–1418",
-    "kelompok": "21 konsili"
+    "kelompok": "21 konsili",
+    "ringkasan": "Mengakhiri Skisma Barat."
    },
    {
     "judul": "Florence",
     "ket": "1431–1445",
-    "kelompok": "21 konsili"
+    "kelompok": "21 konsili",
+    "ringkasan": "Upaya persatuan dengan Gereja-Gereja Timur."
    },
    {
     "judul": "Lateran V",
     "ket": "1512–1517",
-    "kelompok": "21 konsili"
+    "kelompok": "21 konsili",
+    "ringkasan": "Agenda pembaruan Gereja menjelang Reformasi."
    },
    {
     "judul": "Trente",
     "ket": "1545–1563",
-    "kelompok": "21 konsili"
+    "kelompok": "21 konsili",
+    "ringkasan": "Menjawab Reformasi: pembenaran, sakramen, Kitab Suci dan Tradisi."
    },
    {
     "judul": "Vatikan I",
     "ket": "1869–1870",
-    "kelompok": "21 konsili"
+    "kelompok": "21 konsili",
+    "ringkasan": "Iman dan akal budi, serta infalibilitas Paus."
    },
    {
     "judul": "Vatikan II",
     "ket": "1962–1965",
-    "kelompok": "21 konsili"
+    "kelompok": "21 konsili",
+    "ringkasan": "Pembaruan hidup Gereja dan hubungannya dengan dunia modern.",
+    "tautan": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/index.htm",
+    "label": "Dokumen di Vatican.va"
    },
    {
     "judul": "Dei Verbum",
     "ket": "Konstitusi dogmatis, 1965",
-    "kelompok": "Dokumen Vatikan II"
+    "kelompok": "Dokumen Vatikan II",
+    "ringkasan": "Tentang wahyu ilahi, Kitab Suci, dan Tradisi.",
+    "tautan": "https://www.dokpenkwi.org/wp-content/uploads/2020/01/Seri-Dokumen-Gerejawi-No-8-DEI-VERBUM.pdf",
+    "label": "PDF Indonesia (Dokpen KWI)"
    },
    {
     "judul": "Sacrosanctum Concilium",
     "ket": "Konstitusi liturgi, 1963",
-    "kelompok": "Dokumen Vatikan II"
+    "kelompok": "Dokumen Vatikan II",
+    "ringkasan": "Pembaruan liturgi dan partisipasi aktif umat.",
+    "tautan": "https://www.dokpenkwi.org/wp-content/uploads/2020/02/Seri-Dokumen-Gerejawi-No-9-SACROSANCTUM-CONCILIUM.pdf",
+    "label": "PDF Indonesia (Dokpen KWI)"
    }
   ]
  },
@@ -134,167 +164,232 @@
    {
     "judul": "Pastor Bonus",
     "ket": "1988, sudah digantikan Praedicate Evangelium",
-    "kelompok": "Konstitusi apostolik"
+    "kelompok": "Konstitusi apostolik",
+    "ringkasan": "Penataan Kuria Roma."
    },
    {
     "judul": "Praedicate Evangelium",
     "ket": "2022",
-    "kelompok": "Konstitusi apostolik"
+    "kelompok": "Konstitusi apostolik",
+    "ringkasan": "Penataan baru Kuria Roma demi pewartaan Injil."
    },
    {
     "judul": "Pascite Gregem Dei",
     "ket": "2021",
-    "kelompok": "Konstitusi apostolik"
+    "kelompok": "Konstitusi apostolik",
+    "ringkasan": "Pembaruan hukum pidana dalam Kitab Hukum Kanonik."
    },
    {
     "judul": "Ex Corde Ecclesiae",
     "ket": "1990",
-    "kelompok": "Konstitusi apostolik"
+    "kelompok": "Konstitusi apostolik",
+    "ringkasan": "Jati diri universitas Katolik."
    },
    {
     "judul": "Rerum Novarum",
     "ket": "1891",
-    "kelompok": "Ensiklik Paus Leo XIII"
+    "kelompok": "Ensiklik Paus Leo XIII",
+    "ringkasan": "Hak pekerja, milik pribadi, dan keadilan sosial.",
+    "tautan": "https://www.vatican.va/content/leo-xiii/en/encyclicals/documents/hf_l-xiii_enc_15051891_rerum-novarum.html",
+    "label": "Baca di Vatican.va (Inggris)"
    },
    {
     "judul": "Mystici Corporis Christi",
     "ket": "1943",
-    "kelompok": "Ensiklik Paus Pius XII"
+    "kelompok": "Ensiklik Paus Pius XII",
+    "ringkasan": "Gereja sebagai Tubuh Mistik Kristus.",
+    "tautan": "https://www.vatican.va/offices/papal_docs_list.html",
+    "label": "Daftar di Vatican.va"
    },
    {
     "judul": "Mediator Dei",
     "ket": "1947",
-    "kelompok": "Ensiklik Paus Pius XII"
+    "kelompok": "Ensiklik Paus Pius XII",
+    "ringkasan": "Makna dan hakikat liturgi.",
+    "tautan": "https://www.vatican.va/offices/papal_docs_list.html",
+    "label": "Daftar di Vatican.va"
    },
    {
     "judul": "Mater et Magistra",
     "ket": "1961",
-    "kelompok": "Ensiklik Paus Yohanes XXIII"
+    "kelompok": "Ensiklik Paus Yohanes XXIII",
+    "ringkasan": "Gereja dan kemajuan sosial, termasuk nasib petani.",
+    "tautan": "https://www.vatican.va/offices/papal_docs_list.html",
+    "label": "Daftar di Vatican.va"
    },
    {
     "judul": "Pacem in Terris",
     "ket": "1963",
-    "kelompok": "Ensiklik Paus Yohanes XXIII"
+    "kelompok": "Ensiklik Paus Yohanes XXIII",
+    "ringkasan": "Perdamaian berdasarkan kebenaran, keadilan, kasih, dan kebebasan.",
+    "tautan": "https://www.vatican.va/offices/papal_docs_list.html",
+    "label": "Daftar di Vatican.va"
    },
    {
     "judul": "Mysterium Fidei",
     "ket": "1965",
-    "kelompok": "Ensiklik Paus Paulus VI"
+    "kelompok": "Ensiklik Paus Paulus VI",
+    "ringkasan": "Ajaran tentang Ekaristi dan kehadiran nyata Kristus.",
+    "tautan": "https://www.vatican.va/offices/papal_docs_list.html",
+    "label": "Daftar di Vatican.va"
    },
    {
     "judul": "Humanae Vitae",
     "ket": "1968",
-    "kelompok": "Ensiklik Paus Paulus VI"
+    "kelompok": "Ensiklik Paus Paulus VI",
+    "ringkasan": "Cinta suami istri dan penerusan kehidupan.",
+    "tautan": "https://www.vatican.va/content/paul-vi/en/encyclicals/documents/hf_p-vi_enc_25071968_humanae-vitae.html",
+    "label": "Baca di Vatican.va (Inggris)"
    },
    {
     "judul": "Redemptor Hominis",
     "ket": "1979",
-    "kelompok": "Ensiklik Paus Yohanes Paulus II"
+    "kelompok": "Ensiklik Paus Yohanes Paulus II",
+    "ringkasan": "Kristus Penebus dan martabat manusia.",
+    "tautan": "https://www.vatican.va/offices/papal_docs_list.html",
+    "label": "Daftar di Vatican.va"
    },
    {
     "judul": "Veritatis Splendor",
     "ket": "1993",
-    "kelompok": "Ensiklik Paus Yohanes Paulus II"
+    "kelompok": "Ensiklik Paus Yohanes Paulus II",
+    "ringkasan": "Dasar ajaran moral: kebenaran dan kebebasan.",
+    "tautan": "https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html",
+    "label": "Baca di Vatican.va (Inggris)"
    },
    {
     "judul": "Evangelium Vitae",
     "ket": "1995",
-    "kelompok": "Ensiklik Paus Yohanes Paulus II"
+    "kelompok": "Ensiklik Paus Yohanes Paulus II",
+    "ringkasan": "Nilai dan keluhuran hidup manusia.",
+    "tautan": "https://www.vatican.va/offices/papal_docs_list.html",
+    "label": "Daftar di Vatican.va"
    },
    {
     "judul": "Fides et Ratio",
     "ket": "1998",
-    "kelompok": "Ensiklik Paus Yohanes Paulus II"
+    "kelompok": "Ensiklik Paus Yohanes Paulus II",
+    "ringkasan": "Hubungan iman dan akal budi.",
+    "tautan": "https://www.vatican.va/offices/papal_docs_list.html",
+    "label": "Daftar di Vatican.va"
    },
    {
     "judul": "Deus Caritas Est",
     "ket": "2005",
-    "kelompok": "Ensiklik Paus Benediktus XVI"
+    "kelompok": "Ensiklik Paus Benediktus XVI",
+    "ringkasan": "Allah adalah kasih, dan pelayanan kasih Gereja.",
+    "tautan": "https://www.vatican.va/offices/papal_docs_list.html",
+    "label": "Daftar di Vatican.va"
    },
    {
     "judul": "Spe Salvi",
     "ket": "2007",
-    "kelompok": "Ensiklik Paus Benediktus XVI"
+    "kelompok": "Ensiklik Paus Benediktus XVI",
+    "ringkasan": "Harapan Kristiani.",
+    "tautan": "https://www.vatican.va/offices/papal_docs_list.html",
+    "label": "Daftar di Vatican.va"
    },
    {
     "judul": "Caritas in Veritate",
     "ket": "2009",
-    "kelompok": "Ensiklik Paus Benediktus XVI"
+    "kelompok": "Ensiklik Paus Benediktus XVI",
+    "ringkasan": "Pembangunan manusia seutuhnya dalam kasih dan kebenaran."
    },
    {
     "judul": "Lumen Fidei",
     "ket": "2013, melanjutkan karya Benediktus XVI",
-    "kelompok": "Ensiklik Paus Fransiskus"
+    "kelompok": "Ensiklik Paus Fransiskus",
+    "ringkasan": "Terang iman.",
+    "tautan": "https://www.vatican.va/content/francesco/en/encyclicals/documents/papa-francesco_20130629_enciclica-lumen-fidei.html",
+    "label": "Baca di Vatican.va (Inggris)"
    },
    {
     "judul": "Laudato Si’",
     "ket": "2015",
-    "kelompok": "Ensiklik Paus Fransiskus"
+    "kelompok": "Ensiklik Paus Fransiskus",
+    "ringkasan": "Kepedulian terhadap bumi, rumah kita bersama."
    },
    {
     "judul": "Fratelli Tutti",
     "ket": "2020",
-    "kelompok": "Ensiklik Paus Fransiskus"
+    "kelompok": "Ensiklik Paus Fransiskus",
+    "ringkasan": "Persaudaraan dan persahabatan sosial."
    },
    {
     "judul": "Dilexit Nos",
     "ket": "2024",
-    "kelompok": "Ensiklik Paus Fransiskus"
+    "kelompok": "Ensiklik Paus Fransiskus",
+    "ringkasan": "Kasih dalam Hati Kudus Yesus."
    },
    {
     "judul": "Magnifica Humanitas",
     "ket": "2026",
-    "kelompok": "Ensiklik Paus Leo XIV"
+    "kelompok": "Ensiklik Paus Leo XIV",
+    "ringkasan": "Menjaga martabat manusia di zaman kecerdasan buatan.",
+    "tautan": "https://www.vatican.va/content/leo-xiv/en/encyclicals.html",
+    "label": "Baca di Vatican.va"
    },
    {
     "judul": "Evangelii Nuntiandi",
     "ket": "1975",
-    "kelompok": "Anjuran apostolik"
+    "kelompok": "Anjuran apostolik",
+    "ringkasan": "Pewartaan Injil di dunia modern."
    },
    {
     "judul": "Familiaris Consortio",
     "ket": "1981",
-    "kelompok": "Anjuran apostolik"
+    "kelompok": "Anjuran apostolik",
+    "ringkasan": "Peran keluarga Kristiani."
    },
    {
     "judul": "Christifideles Laici",
     "ket": "1988",
-    "kelompok": "Anjuran apostolik"
+    "kelompok": "Anjuran apostolik",
+    "ringkasan": "Panggilan dan perutusan kaum awam."
    },
    {
     "judul": "Amoris Laetitia",
     "ket": "2016",
-    "kelompok": "Anjuran apostolik"
+    "kelompok": "Anjuran apostolik",
+    "ringkasan": "Cinta dalam keluarga dan pendampingan pastoral."
    },
    {
     "judul": "Gaudete et Exsultate",
     "ket": "2018",
-    "kelompok": "Anjuran apostolik"
+    "kelompok": "Anjuran apostolik",
+    "ringkasan": "Panggilan menuju kekudusan sehari-hari."
    },
    {
     "judul": "Querida Amazonia",
     "ket": "2020",
-    "kelompok": "Anjuran apostolik"
+    "kelompok": "Anjuran apostolik",
+    "ringkasan": "Impian sosial, budaya, ekologis, dan gerejawi bagi Amazonia."
    },
    {
     "judul": "Dilexi Te",
     "ket": "2025",
-    "kelompok": "Anjuran apostolik"
+    "kelompok": "Anjuran apostolik",
+    "ringkasan": "Kasih kepada kaum miskin.",
+    "tautan": "https://www.humandevelopment.va/en/news/2025/dilexi_te_esortazione_apostolica_di_papa_leone_xiv_sull_amore_verso_i_poveri.html",
+    "label": "Sumber resmi Vatikan"
    },
    {
     "judul": "Summorum Pontificum",
     "ket": "2007, sebagian besar dicabut oleh Traditionis Custodes",
-    "kelompok": "Motu proprio"
+    "kelompok": "Motu proprio",
+    "ringkasan": "Penggunaan liturgi Romawi sebelum pembaruan 1970."
    },
    {
     "judul": "Spiritus Domini",
     "ket": "2021",
-    "kelompok": "Motu proprio"
+    "kelompok": "Motu proprio",
+    "ringkasan": "Membuka pelayanan lektor dan akolit bagi perempuan."
    },
    {
     "judul": "Traditionis Custodes",
     "ket": "2021",
-    "kelompok": "Motu proprio"
+    "kelompok": "Motu proprio",
+    "ringkasan": "Membatasi penggunaan liturgi Romawi lama."
    }
   ]
  },
@@ -302,19 +397,28 @@
   "kategori": "4. Katekismus",
   "isi": [
    {
-    "judul": "Katekismus Gereja Katolik"
+    "judul": "Katekismus Gereja Katolik",
+    "ringkasan": "Rangkuman resmi iman dan moral Katolik.",
+    "tautan": "https://www.vatican.va/archive/ccc/index.htm",
+    "label": "Baca di Vatican.va"
    },
    {
-    "judul": "Kompendium KGK"
+    "judul": "Kompendium KGK",
+    "ringkasan": "Ringkasan Katekismus dalam bentuk tanya jawab.",
+    "tautan": "https://press.vatican.va/archive/ccc/index.htm",
+    "label": "Pilih bahasa Indonesia"
    },
    {
-    "judul": "Katekismus Romawi (Tridentin)"
+    "judul": "Katekismus Romawi (Tridentin)",
+    "ringkasan": "Katekismus untuk para pastor sesudah Konsili Trente."
    },
    {
-    "judul": "Youcat"
+    "judul": "Youcat",
+    "ringkasan": "Katekismus untuk orang muda."
    },
    {
-    "judul": "Docat"
+    "judul": "Docat",
+    "ringkasan": "Ajaran sosial Gereja untuk orang muda."
    },
    {
     "judul": "Katekismus daerah (KWI dan lainnya)"
@@ -325,16 +429,20 @@
   "kategori": "5. Doktrin dan Dogma",
   "isi": [
    {
-    "judul": "Syahadat Nicea-Konstantinopel"
+    "judul": "Syahadat Nicea-Konstantinopel",
+    "ringkasan": "Pengakuan iman yang didoakan dalam Misa."
    },
    {
-    "judul": "Syahadat Athanasius"
+    "judul": "Syahadat Athanasius",
+    "ringkasan": "Pengakuan iman tentang Tritunggal dan Inkarnasi."
    },
    {
-    "judul": "Maria Dikandung Tanpa Noda"
+    "judul": "Maria Dikandung Tanpa Noda",
+    "ringkasan": "Dogma tahun 1854: Maria bebas dari dosa asal sejak dikandung."
    },
    {
-    "judul": "Maria Diangkat ke Surga"
+    "judul": "Maria Diangkat ke Surga",
+    "ringkasan": "Dogma tahun 1950: Maria diangkat jiwa dan raga ke surga."
    },
    {
     "judul": "Dogma Kristologi"
@@ -354,10 +462,12 @@
   "kategori": "6. Liturgi",
   "isi": [
    {
-    "judul": "Missale Romanum"
+    "judul": "Missale Romanum",
+    "ringkasan": "Buku doa dan tata perayaan Misa."
    },
    {
-    "judul": "Liturgia Horarum (Brevir)"
+    "judul": "Liturgia Horarum (Brevir)",
+    "ringkasan": "Ibadat harian Gereja."
    },
    {
     "judul": "Kalender Liturgi"
@@ -375,7 +485,8 @@
     "judul": "Tata Cara Pemakaman"
    },
    {
-    "judul": "Pedoman Umum Misale Romawi"
+    "judul": "Pedoman Umum Misale Romawi",
+    "ringkasan": "Petunjuk tata cara merayakan Misa."
    },
    {
     "judul": "Caeremoniale Episcoporum"
@@ -387,11 +498,15 @@
   "isi": [
    {
     "judul": "Kitab Hukum Kanonik",
-    "ket": "1983"
+    "ket": "1983",
+    "ringkasan": "Hukum Gereja Latin.",
+    "tautan": "https://www.vatican.va/archive/ENG1104/",
+    "label": "Baca di Vatican.va (Inggris)"
    },
    {
     "judul": "Kanon Gereja-Gereja Timur (CCEO)",
-    "ket": "1990"
+    "ket": "1990",
+    "ringkasan": "Hukum Gereja-Gereja Katolik Timur."
    },
    {
     "judul": "Kitab Hukum Kanonik lama",
@@ -409,27 +524,39 @@
   "kategori": "8. Ajaran Sosial Gereja",
   "isi": [
    {
-    "judul": "Kompendium Ajaran Sosial Gereja"
+    "judul": "Kompendium Ajaran Sosial Gereja",
+    "ringkasan": "Rangkuman ajaran sosial Gereja.",
+    "tautan": "https://www.vatican.va/roman_curia/pontifical_councils/justpeace/documents/rc_pc_justpeace_doc_20060526_compendio-dott-soc_en.html",
+    "label": "Baca di Vatican.va (Inggris)"
    },
    {
     "judul": "Rerum Novarum",
-    "ket": "1891"
+    "ket": "1891",
+    "ringkasan": "Hak pekerja, milik pribadi, dan keadilan sosial.",
+    "tautan": "https://www.vatican.va/content/leo-xiii/en/encyclicals/documents/hf_l-xiii_enc_15051891_rerum-novarum.html",
+    "label": "Baca di Vatican.va (Inggris)"
    },
    {
     "judul": "Mater et Magistra",
-    "ket": "1961"
+    "ket": "1961",
+    "ringkasan": "Gereja dan kemajuan sosial, termasuk nasib petani.",
+    "tautan": "https://www.vatican.va/offices/papal_docs_list.html",
+    "label": "Daftar di Vatican.va"
    },
    {
     "judul": "Populorum Progressio",
-    "ket": "1967"
+    "ket": "1967",
+    "ringkasan": "Pembangunan bangsa-bangsa."
    },
    {
     "judul": "Laborem Exercens",
-    "ket": "1981"
+    "ket": "1981",
+    "ringkasan": "Martabat kerja manusia."
    },
    {
     "judul": "Centesimus Annus",
-    "ket": "1991"
+    "ket": "1991",
+    "ringkasan": "Seratus tahun Rerum Novarum: ekonomi dan kebebasan."
    }
   ]
  },
@@ -439,32 +566,38 @@
    {
     "judul": "Donum Vitae",
     "ket": "1987",
-    "kelompok": "Ajaran Iman"
+    "kelompok": "Ajaran Iman",
+    "ringkasan": "Penghormatan hidup manusia dan teknik reproduksi."
    },
    {
     "judul": "Dominus Iesus",
     "ket": "2000",
-    "kelompok": "Ajaran Iman"
+    "kelompok": "Ajaran Iman",
+    "ringkasan": "Keesaan penyelamatan dalam Yesus Kristus dan Gereja."
    },
    {
     "judul": "Dignitas Personae",
     "ket": "2008",
-    "kelompok": "Ajaran Iman"
+    "kelompok": "Ajaran Iman",
+    "ringkasan": "Persoalan bioetika."
    },
    {
     "judul": "Inaestimabile Donum",
     "ket": "1980",
-    "kelompok": "Ibadat dan Sakramen"
+    "kelompok": "Ibadat dan Sakramen",
+    "ringkasan": "Norma ibadat Ekaristi."
    },
    {
     "judul": "Redemptionis Sacramentum",
     "ket": "2004",
-    "kelompok": "Ibadat dan Sakramen"
+    "kelompok": "Ibadat dan Sakramen",
+    "ringkasan": "Hal yang harus ditaati dan dihindari terkait Ekaristi."
    },
    {
     "judul": "Humana Communitas",
     "ket": "Surat Paus Fransiskus kepada Akademi Kepausan untuk Kehidupan, 2019",
-    "kelompok": "Lainnya"
+    "kelompok": "Lainnya",
+    "ringkasan": "Tentang komunitas manusia dan etika kehidupan."
    },
    {
     "judul": "Dokumen Evangelisasi",
@@ -485,31 +618,38 @@
   "isi": [
    {
     "judul": "Mengikuti Jejak Kristus",
-    "ket": "Imitatio Christi"
+    "ket": "Imitatio Christi",
+    "ringkasan": "Bacaan rohani klasik tentang hidup batin."
    },
    {
     "judul": "Pengakuan-Pengakuan",
-    "ket": "St. Agustinus"
+    "ket": "St. Agustinus",
+    "ringkasan": "Riwayat pertobatan dalam bentuk doa."
    },
    {
     "judul": "Summa Theologiae",
-    "ket": "St. Thomas Aquinas"
+    "ket": "St. Thomas Aquinas",
+    "ringkasan": "Uraian teologi yang sistematis."
    },
    {
     "judul": "Malam Gelap Jiwa",
-    "ket": "St. Yohanes dari Salib"
+    "ket": "St. Yohanes dari Salib",
+    "ringkasan": "Pemurnian jiwa menuju persatuan dengan Allah."
    },
    {
     "judul": "Puri Batin",
-    "ket": "St. Teresa Avila"
+    "ket": "St. Teresa Avila",
+    "ringkasan": "Tahap-tahap doa menuju persatuan dengan Allah."
    },
    {
     "judul": "Filotea",
-    "ket": "St. Fransiskus de Sales"
+    "ket": "St. Fransiskus de Sales",
+    "ringkasan": "Panduan hidup saleh bagi orang awam."
    },
    {
     "judul": "Buku Harian",
-    "ket": "St. Faustina"
+    "ket": "St. Faustina",
+    "ringkasan": "Catatan rohani tentang Kerahiman Ilahi."
    }
   ]
  },
@@ -517,10 +657,12 @@
   "kategori": "11. Katekese Modern",
   "isi": [
    {
-    "judul": "Youcat"
+    "judul": "Youcat",
+    "ringkasan": "Katekismus untuk orang muda."
    },
    {
-    "judul": "Docat"
+    "judul": "Docat",
+    "ringkasan": "Ajaran sosial Gereja untuk orang muda."
    },
    {
     "judul": "Youcat Bible"
@@ -534,7 +676,8 @@
   "kategori": "12. Martir dan Orang Kudus",
   "isi": [
    {
-    "judul": "Martyrologium Romanum"
+    "judul": "Martyrologium Romanum",
+    "ringkasan": "Daftar resmi para kudus menurut hari peringatan."
    },
    {
     "judul": "Vitae Sanctorum"
@@ -573,16 +716,6 @@
    {
     "judul": "St. Agustinus",
     "kelompok": "Bapa Gereja"
-   }
-  ]
- },
- {
-  "kategori": "Contoh pembaca",
-  "isi": [
-   {
-    "judul": "Dokumen Contoh",
-    "ket": "Untuk mencoba fitur, hapus kalau sudah ada dokumen asli",
-    "berkas": "contoh.json"
    }
   ]
  }

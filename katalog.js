@@ -58,19 +58,20 @@
     const div = el('div', '', 'dok');
     const nama = el('span', dok.judul);
     if (dok.ket) nama.append(el('small', dok.ket));
+    if (dok.ringkasan) nama.append(el('small', dok.ringkasan));
     div.append(nama);
     if (dok.berkas) {
       const b = el('button', 'Baca', 'kecil');
       b.onclick = () => buka(dok);
       div.append(b);
     } else if (dok.tautan?.startsWith('https://')) {
-      const a = el('a', 'Sumber resmi');
+      const a = el('a', dok.label || 'Sumber resmi');
       a.href = dok.tautan;
       a.target = '_blank';
       a.rel = 'noopener';
       div.append(a);
     } else {
-      div.append(el('small', 'Belum tersedia'));
+      div.append(el('small', 'Tautan belum ada'));
     }
     return div;
   }
@@ -80,7 +81,7 @@
     const k = q('cari-dok').value.trim().toLowerCase();
     const hasil = [];
     for (const kat of katalog) {
-      const cocok = kat.isi.filter(d => `${d.judul} ${d.ket || ''} ${d.kelompok || ''} ${kat.kategori}`.toLowerCase().includes(k));
+      const cocok = kat.isi.filter(d => `${d.judul} ${d.ket || ''} ${d.ringkasan || ''} ${d.kelompok || ''} ${kat.kategori}`.toLowerCase().includes(k));
       if (!cocok.length) continue;
       const det = el('details');
       det.open = k !== '';

@@ -1,4 +1,4 @@
-const CACHE = 'pik-v3';
+const CACHE = 'pik-v4';
 const INTI = ['./', 'index.html', 'style.css', 'app.js', 'katalog.js', 'data/dokumen.json'];
 
 self.addEventListener('install', e => {
