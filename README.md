@@ -75,8 +75,8 @@ cp -r data/. data-lokal/
 
 ## Hak cipta
 
-- Teks Alkitab dan dokumen Gereja tetap milik pemegang hak ciptanya masing-masing, dan tidak boleh disalin ulang dari proyek ini tanpa izin mereka.
-- Dokumen Gereja akan dicantumkan dengan sumber dan tautan resminya. Teks penuh hanya dimuat jika diizinkan.
+- Teks Alkitab dan dokumen Gereja tetap milik pemegang hak ciptanya masing-masing.
+- Dokumen Gereja akan dicantumkan dengan sumber dan tautan resminya.
 - Lisensi untuk kode program belum ditentukan.
 
 Jika Anda pemegang hak dan ada materi yang perlu diperbaiki atau diturunkan, silakan buka **Issues** di repo ini. Permintaan akan segera ditindaklanjuti.
