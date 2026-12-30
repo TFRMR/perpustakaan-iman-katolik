@@ -5,12 +5,15 @@
   const gaya = el('style', `
     body { padding-bottom: 6rem; }
     .tab { display: none; }
-    #menu-bawah { position: fixed; left: 0; right: 0; bottom: 0; z-index: 10; display: flex; height: 58px;
+    html { overflow-x: hidden; }
+    #menu-bawah { position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; display: flex; height: 58px; margin: 0;
       background: #081a13; border-top: 1px solid rgba(217,178,90,.35); }
     #menu-bawah button { flex: 1; border: 0; border-radius: 0; background: none; color: #a9b8a4; font-size: .72rem; line-height: 1.3; padding: .2rem; }
     #menu-bawah button span { display: block; font-size: 1.15rem; }
     #menu-bawah button[aria-pressed="true"] { color: #d9b25a; }
-    #pik-layar { bottom: 58px !important; }
+    #pik-layar { bottom: auto !important; height: calc(100vh - 58px); height: calc(100dvh - 58px); }
+    #pik-layar section { padding: 3rem 1rem 1rem !important; }
+    #pik-layar section p { max-height: 60% !important; }
     #pik-layar > button { display: none; }
     #pasang { position: fixed; top: .6rem; right: .6rem; z-index: 13; font-size: .75rem; padding: .3rem .7rem;
       border-radius: 99px; background: #0f2a20; color: #d9b25a; }

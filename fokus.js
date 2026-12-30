@@ -192,6 +192,7 @@
     const ayat = objek('pik-ayat');
     const dibaca = k => Math.min(Object.keys(ayat[k] || {}).length, jumlahAyat[k]);
     let total = 0, sudah = 0;
+    const info = buat('p', 'Ketuk kotak untuk melihat keterangan pasal.', 'position:sticky;top:0;padding:.3rem;background:var(--dasar,#0b2119)');
     const baris = daftar.map(b => {
       let t = 0, s = 0;
       const wadah = buat('div', '', 'margin:.5rem 0');
@@ -204,7 +205,7 @@
         const k = buat('button', '', `width:14px;height:14px;padding:0;border-radius:3px;border:1px solid var(--garis,#999);background:${warna}`);
         k.title = `${kunci}: ${n}/${jumlahAyat[kunci]} ayat`;
         k.setAttribute('aria-label', k.title);
-        k.onclick = () => { peta.hidden = true; (window.pikSlide || ((k, p) => mulai({ k, p })))(b.id, c); };
+        k.onclick = () => { info.textContent = k.title; };
         kotak.append(k);
       }
       total += t;
@@ -220,7 +221,7 @@
     peta.replaceChildren(
       buat('h3', total && sudah === total ? 'Katam. Syukur kepada Allah!' : `Sudah dibaca ${persen(sudah, total)}`),
       buat('p', `${sudah} dari ${total} ayat · runtun ${runtun(tanggal)} hari`),
-      tombol('Simpan cadangan', cadangkan), buat('p', 'Pulihkan dari cadangan:'), berkas, ...baris);
+      tombol('Simpan cadangan', cadangkan), buat('p', 'Pulihkan dari cadangan:'), berkas, info, ...baris);
   }
 
   // ---------- Tombol kecil di halaman ----------
