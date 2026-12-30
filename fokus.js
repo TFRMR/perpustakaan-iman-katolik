@@ -42,7 +42,14 @@
   document.body.append(layar);
 
   let kitab, p = 0, a = 0;
+  // Penanda lanjutan hanya berpindah ke ayat yang BELUM dibaca, jadi membaca ulang tidak menggesernya
+  const terbaca = (pasal, v) => !!objek('pik-ayat')[`${kitab.name} ${pasal.chapter}`]?.[v.verse];
+  function simpanPenanda() {
+    const pasal = kitab.chapters[p], v = pasal.verses[a];
+    if (v && !terbaca(pasal, v)) localStorage.setItem('pik-fokus', JSON.stringify({ k: kitab.id, p: pasal.chapter, a }));
+  }
   function gambarAyat() {
+    simpanPenanda();
     const pasal = kitab.chapters[p];
     if (a >= pasal.verses.length) {
       kepala.textContent = `${kitab.name} ${pasal.chapter}`;
@@ -71,10 +78,19 @@
     else if (p > 0) { p--; a = kitab.chapters[p].verses.length - 1; }
     gambarAyat();
   }
-  async function mulai() {
-    try { kitab = await ambil(`kitab/${pilihKitab.value}.json`); } catch (e) { return alert('Kitab belum bisa dimuat'); }
-    p = Math.max(0, kitab.chapters.findIndex(c => String(c.chapter) === pilihPasal.value));
-    a = 0;
+  let pilihanBaru = false;
+  for (const el of [pilihKitab, pilihPasal]) el.addEventListener('change', e => { if (e.isTrusted) pilihanBaru = true; });
+  async function mulai(tujuan) {
+    const penanda = objek('pik-fokus');
+    const lanjut = !tujuan?.k && !pilihanBaru && penanda.k;
+    const asal = tujuan?.k ? tujuan : lanjut ? penanda : { k: pilihKitab.value, p: pilihPasal.value };
+    try { kitab = await ambil(`kitab/${asal.k}.json`); } catch (e) { return alert('Kitab belum bisa dimuat'); }
+    pilihanBaru = false;
+    p = Math.max(0, kitab.chapters.findIndex(c => String(c.chapter) === String(asal.p)));
+    const ayat = kitab.chapters[p].verses;
+    const mulaiDari = lanjut ? Math.min(penanda.a, ayat.length - 1) : 0;
+    a = ayat.findIndex((v, i) => i >= mulaiDari && !terbaca(kitab.chapters[p], v));
+    if (a < 0) a = lanjut ? mulaiDari : 0;
     layar.hidden = false;
     layar.style.display = 'flex';
     document.body.style.overflow = 'hidden';
@@ -84,6 +100,8 @@
     layar.hidden = true;
     layar.style.display = 'none';
     document.body.style.overflow = '';
+    pilihKitab.value = kitab.id;
+    pilihKitab.dispatchEvent(new Event('change'));
     pilihPasal.value = kitab.chapters[p].chapter;
     pilihPasal.dispatchEvent(new Event('change'));
   }
@@ -132,7 +150,7 @@
 
   // ---------- Cadangan semua data pribadi ----------
   async function cadangkan() {
-    const data = JSON.stringify({ aplikasi: 'pik', jurnal: objek('pik-jurnal'), baca: baca(), ayat: objek('pik-ayat') });
+    const data = JSON.stringify({ aplikasi: 'pik', jurnal: objek('pik-jurnal'), baca: baca(), ayat: objek('pik-ayat'), fokus: objek('pik-fokus') });
     const nama = `cadangan-perpustakaan-${tgl(new Date())}.json`;
     if (window.showSaveFilePicker) {   // bisa memilih folder sendiri
       try {
@@ -163,6 +181,7 @@
       simpan(b);
       localStorage.setItem('pik-ayat', JSON.stringify(y));
       localStorage.setItem('pik-jurnal', JSON.stringify(j));
+      if (m.fokus?.k && !objek('pik-fokus').k) localStorage.setItem('pik-fokus', JSON.stringify(m.fokus));
       alert('Data dipulihkan');
       location.reload();
     } catch (e) { alert('Berkas cadangan tidak bisa dibaca'); }
@@ -170,8 +189,8 @@
 
   async function gambarPeta() {
     try { await hitung(); } catch (e) { peta.replaceChildren(buat('p', 'Data kitab belum bisa dimuat.')); return; }
-    const data = baca(), ayat = objek('pik-ayat');
-    const dibaca = k => data[k] ? jumlahAyat[k] : Math.min(Object.keys(ayat[k] || {}).length, jumlahAyat[k]);
+    const ayat = objek('pik-ayat');
+    const dibaca = k => Math.min(Object.keys(ayat[k] || {}).length, jumlahAyat[k]);
     let total = 0, sudah = 0;
     const baris = daftar.map(b => {
       let t = 0, s = 0;
@@ -185,14 +204,7 @@
         const k = buat('button', '', `width:14px;height:14px;padding:0;border-radius:3px;border:1px solid var(--garis,#999);background:${warna}`);
         k.title = `${kunci}: ${n}/${jumlahAyat[kunci]} ayat`;
         k.setAttribute('aria-label', k.title);
-        k.onclick = () => {
-          const d = baca(), y = objek('pik-ayat');
-          if (n) { if (!confirm(`${k.title}. Hapus tandanya?`)) return; delete d[kunci]; delete y[kunci]; }
-          else d[kunci] = tgl(new Date());
-          simpan(d);
-          localStorage.setItem('pik-ayat', JSON.stringify(y));
-          gambarPeta();
-        };
+        k.onclick = () => { peta.hidden = true; mulai({ k: b.id, p: c }); };
         kotak.append(k);
       }
       total += t;
@@ -204,7 +216,7 @@
     berkas.type = 'file';
     berkas.accept = '.json';
     berkas.onchange = () => pulihkan(berkas.files[0]);
-    const tanggal = [...Object.values(data), ...Object.values(ayat).flatMap(x => Object.values(x))];
+    const tanggal = [...Object.values(ayat).flatMap(x => Object.values(x))];
     peta.replaceChildren(
       buat('h3', total && sudah === total ? 'Katam. Syukur kepada Allah!' : `Sudah dibaca ${persen(sudah, total)}`),
       buat('p', `${sudah} dari ${total} ayat · runtun ${runtun(tanggal)} hari`),
@@ -217,19 +229,11 @@
     peta.hidden = !peta.hidden;
     if (!peta.hidden) gambarPeta();
   });
-  const selesaiPasal = tombol('Tandai selesai', () => {
-    const judul = isi.querySelector('h2')?.textContent;
-    if (!daftar.some(b => b.chapters.some(c => `${b.name} ${c}` === judul))) return;
-    tandai(judul);
-    selesaiPasal.textContent = 'Sudah ditandai';
-    if (!peta.hidden) gambarPeta();
-  });
-  new MutationObserver(() => { selesaiPasal.textContent = 'Tandai selesai'; }).observe(isi, { childList: true });
-  deret.append(tombol('Mode Fokus', mulai));
+  deret.append(tombol('Mode Fokus', () => mulai()));
   const jurnal = [...document.querySelectorAll('#ruang-kitab button')].find(t => t.textContent === 'Jurnal Saya');
   if (jurnal) { jurnal.style.marginTop = ''; jurnal.before(deret); deret.append(jurnal); }
   else isi.before(deret);
-  deret.append(tombolPeta, selesaiPasal);
+  deret.append(tombolPeta);
   deret.after(peta);
   navigator.storage?.persist?.();   // minta browser tidak membuang data otomatis
 })();
