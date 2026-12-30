@@ -79,6 +79,7 @@
 
   // ---------- Slide ayat (seperti video pendek) ----------
   const layar = el('div', '', 'position:fixed;inset:0;z-index:11;overflow-y:auto;scroll-snap-type:y mandatory;background:#081a13;color:#ece5cf;display:none');
+  layar.id = 'pik-layar';   // menu bawah tetap terlihat di bawahnya
   document.body.append(layar);
   let pengamat;
   const mulaiLihat = new Map();
@@ -163,6 +164,7 @@
     tutup.style.cssText = 'position:fixed;top:.8rem;right:.8rem;z-index:1;background:#0f2a20';
     layar.replaceChildren(tutup, ...bagian, akhir);
     layar.style.display = 'block';
+    document.dispatchEvent(new Event('pik-slide'));
     document.body.style.overflow = 'hidden';
     const dibaca = ambilLokal('pik-ayat')[kunci] || {};
     bagian[Math.max(0, pasal.verses.findIndex(v => !dibaca[v.verse]))].scrollIntoView();

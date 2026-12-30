@@ -204,7 +204,7 @@
         const k = buat('button', '', `width:14px;height:14px;padding:0;border-radius:3px;border:1px solid var(--garis,#999);background:${warna}`);
         k.title = `${kunci}: ${n}/${jumlahAyat[kunci]} ayat`;
         k.setAttribute('aria-label', k.title);
-        k.onclick = () => { peta.hidden = true; mulai({ k: b.id, p: c }); };
+        k.onclick = () => { peta.hidden = true; (window.pikSlide || ((k, p) => mulai({ k, p })))(b.id, c); };
         kotak.append(k);
       }
       total += t;

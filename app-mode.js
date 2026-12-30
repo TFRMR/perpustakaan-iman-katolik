@@ -50,6 +50,16 @@
     menu.append(b);
   }
   document.body.append(menu);
+  document.addEventListener('pik-slide', () => pilih('Ayat'));
+
+  // Kolom cari selalu kosong setelah halaman dimuat ulang
+  const kolom = ['kata', 'cari-dok'].map($id).filter(Boolean);
+  const kosongkan = () => kolom.forEach(i => { i.value = ''; i.dispatchEvent(new Event('input')); });
+  kolom.forEach(i => { i.autocomplete = 'off'; i.type = 'search'; });
+  kosongkan();
+  addEventListener('pageshow', () => setTimeout(kosongkan, 0));
+  // Menghapus isi kolom cari mengembalikan tampilan pasal
+  $id('kata').addEventListener('input', e => { if (e.isTrusted && !e.target.value) tampil(); });
 
   // Buka geser ayat begitu data siap
   (async () => {
