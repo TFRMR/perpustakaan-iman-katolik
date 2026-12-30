@@ -369,7 +369,16 @@
     if (!saya) {   // tamu hanya melihat nama dan foto
       const kepalaTamu = el('div', '', 'text-align:center;margin:1.5rem 0');
       kepalaTamu.append(avatar(o, 96), el('h2', o.username), el('p', 'Masuk atau daftar untuk mengikuti dan mendoakan.'));
+      const masuk = btn('Masuk / Daftar', coba(async () => {
+        await gambarRuang();
+        ruang.querySelector('input')?.focus();
+        scrollTo(0, 0);
+      }));
+      masuk.style.cssText = 'display:block;margin:1rem auto;padding:.7rem 2rem;font-size:1rem;background:#d9b25a;color:#10241b';
+      kepalaTamu.append(masuk);
       ruang.replaceChildren(btn('‹ Kembali', coba(gambarRuang)), kepalaTamu);
+      const { data: p } = await sb.from('pik_pegangan').select('ref,alasan').eq('user_id', o.id).maybeSingle();
+      if (p) masuk.before(el('p', `📌 ${p.ref}${p.alasan ? ' · ' + p.alasan : ''}`, 'color:#d9b25a'));
       return;
     }
     const { status, hubungan } = await dataOrang();
