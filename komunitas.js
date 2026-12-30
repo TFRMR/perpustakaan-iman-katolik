@@ -269,6 +269,68 @@
     const kepala = el('div', '', 'text-align:center;margin:1.5rem 0');
     kepala.append(avatar(o, 96), el('h2', o.username), el('p', s === 'teman' ? 'Saling berteman' : s === 'pengikut' ? 'Mengikutimu' : ''), aksi);
     ruang.replaceChildren(btn('‹ Kembali', coba(gambarRuang)), kepala);
+    try { ruang.append(await bagianDoa(o, ulang)); } catch (e) { /* doa.sql belum dijalankan */ }
+  }
+
+  // ---------- Ayat pegangan dan intensi doa ----------
+  const PILIH_INTENSI = 'id,isi,untuk,user_id,pik_profiles!pik_intensi_user_id_fkey(username,avatar_url)';
+
+  function kartuIntensi(x, doa, ulang) {
+    const d = el('div', '', 'margin:.6rem 0;padding:.6rem .8rem;border:1px solid var(--garis,#999);border-radius:10px');
+    d.append(avatar(x.pik_profiles, 24), el('strong', x.pik_profiles.username), el('div', x.isi));
+    if (x.user_id === saya.id) {
+      const pendoa = doa.filter(a => a.intensi_id === x.id).map(a => a.pik_profiles?.username).filter(Boolean);
+      d.append(el('small', `${x.untuk === 'semua' ? 'Untuk semua anggota' : 'Untuk teman'}${pendoa.length ? ' · Didoakan oleh ' + pendoa.join(', ') : ''} `));
+    } else {
+      const sudah = doa.some(a => a.intensi_id === x.id && a.user_id === saya.id);
+      const t = btn(sudah ? '🙏 Sudah kudoakan' : '🙏 Aku doakan', coba(async () => {
+        if (sudah) cek(await sb.from('pik_doa').delete().eq('intensi_id', x.id).eq('user_id', saya.id));
+        else cek(await sb.from('pik_doa').insert({ intensi_id: x.id }));
+        await ulang();
+      }));
+      d.append(t);
+    }
+    if (x.user_id === saya.id || pengelola) d.append(btn('Hapus', coba(async () => {
+      if (!confirm('Hapus intensi ini?')) return;
+      cek(await sb.from('pik_intensi').delete().eq('id', x.id));
+      await ulang();
+    })));
+    return d;
+  }
+
+  const ambilDoa = async () => cek(await sb.from('pik_doa').select('intensi_id,user_id,pik_profiles(username)'));
+
+  async function bagianDoa(o, ulang) {
+    const kotak = el('div', '', 'margin-top:1.2rem'), milik = o.id === saya.id;
+    const p = cek(await sb.from('pik_pegangan').select('ref,alasan').eq('user_id', o.id).maybeSingle());
+    const intensi = cek(await sb.from('pik_intensi').select(PILIH_INTENSI).eq('user_id', o.id).order('id', { ascending: false }));
+    const doa = await ambilDoa();
+    if (p) kotak.append(el('p', `📌 ${p.ref}${p.alasan ? ' · ' + p.alasan : ''}`, 'text-align:center;color:#d9b25a'));
+    if (intensi.length) kotak.append(el('strong', 'Intensi doa'), ...intensi.map(x => kartuIntensi(x, doa, ulang)));
+    if (!milik) return kotak;
+
+    const ref = isian('Ayat pegangan, mis. Yoh 3:16'), alasan = isian('Mengapa ayat ini? (satu kalimat)');
+    ref.maxLength = 40; alasan.maxLength = 140;
+    ref.value = p?.ref || ''; alasan.value = p?.alasan || '';
+    const isi = isian('Mohon doa untuk…'), untuk = el('select');
+    isi.maxLength = 200;
+    untuk.append(new Option('Hanya teman', 'teman'), new Option('Semua anggota', 'semua'));
+    const tulis = el('details');
+    tulis.append(el('summary', 'Tulis ayat pegangan atau intensi'),
+      ref, alasan, btn('Simpan ayat', coba(async () => { cek(await sb.from('pik_pegangan').upsert({ user_id: saya.id, ref: ref.value.trim(), alasan: alasan.value.trim() })); await ulang(); })),
+      el('hr'), isi, untuk, ' ', btn('Kirim intensi', coba(async () => { cek(await sb.from('pik_intensi').insert({ isi: isi.value.trim(), untuk: untuk.value })); await ulang(); })),
+      el('p', 'Jangan menulis nama atau penyakit orang lain tanpa izinnya.', 'font-size:.8rem'));
+    kotak.append(tulis);
+    return kotak;
+  }
+
+  // Intensi terbaru dari orang lain, di halaman Profil
+  async function intensiSesama(ulang) {
+    const data = cek(await sb.from('pik_intensi').select(PILIH_INTENSI).neq('user_id', saya.id).order('id', { ascending: false }).limit(5));
+    const doa = await ambilDoa();
+    const kotak = el('div', '', 'margin-top:1.2rem');
+    if (data.length) kotak.append(el('strong', 'Mohon didoakan'), ...data.map(x => kartuIntensi(x, doa, ulang)));
+    return kotak;
   }
 
   async function gambarRuang() {
@@ -330,6 +392,9 @@
       judul('Teman', teman), teman.length ? petak(teman.slice(0, 6), 6) : el('small', 'Belum ada teman.'),
       ...(pengikut.length ? [judul('Mengikutimu', pengikut), petak(pengikut.slice(0, 6), 6)] : []),
       judul('Semua anggota', semua), petak(semua.slice(0, 10), 5), atur);
+    try {
+      atur.before(await bagianDoa(saya, gambarRuang), await intensiSesama(gambarRuang));
+    } catch (e) { atur.before(el('small', 'Fitur doa belum aktif. Jalankan doa.sql.')); }
     if (pengelola) ruang.append(await panelPengelola());
   }
 
