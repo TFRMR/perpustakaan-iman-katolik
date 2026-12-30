@@ -497,7 +497,7 @@
 
   // ---------- Mulai ----------
   const fokus = [...document.querySelectorAll('#ruang-kitab button')].find(b => b.textContent === 'Mode Fokus');
-  if (fokus) fokus.onclick = () => slide();
+  if (fokus) fokus.onclick = () => slide($id('kitab').value, $id('pasal').value);
   window.pikSlide = slide;
   window.pikSiap = (async () => {
     await muatSkrip('config.js');
