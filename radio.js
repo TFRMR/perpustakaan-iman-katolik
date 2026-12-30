@@ -12,20 +12,13 @@
     kotak.append(b);
     return b;
   };
-  const tombolSuara = buat('🗣'), tombolLaju = buat('1×'), tombol = buat('🔊');
-  tombolSuara.setAttribute('aria-label', 'Ganti suara');
+  const tombolLaju = buat('1×'), tombol = buat('🔊');
   tombol.setAttribute('aria-label', 'Dengarkan');
   document.body.append(kotak);
 
   let aktif = false, dibacakan = null, calon = null, selesai = false, giliran = 0, kunciLayar;
   let laju = Number(localStorage.getItem('pik-laju')) || 1;
   tombolLaju.textContent = laju + '×';
-  // Tiap suara Indonesia tersedia dalam nada biasa dan nada berat
-  let nomorSuara = Number(localStorage.getItem('pik-suara')) || 0;
-  function pilihanSuara() {
-    const id = suara.getVoices().filter(v => v.lang.toLowerCase().replace('_', '-').startsWith('id'));
-    return (id.length ? id : [null]).flatMap(v => [{ v, nada: 1 }, { v, nada: 0.6 }]);
-  }
   const layar = () => document.getElementById('pik-layar');
   const tampak = () => {
     const l = layar();
@@ -43,13 +36,12 @@
     const teks = ref + sec.querySelector('p').textContent;
     // Dipotong per kalimat karena sebagian browser memutus ucapan yang panjang
     const potongan = teks.match(/[^.!?;:]+[.!?;:]*/g) || [teks];
-    const semua = pilihanSuara(), pilihan = semua[nomorSuara % semua.length];
+    const pilihan = suara.getVoices().find(v => v.lang.toLowerCase().startsWith('id'));
     potongan.forEach((bagian, i) => {
       const u = new SpeechSynthesisUtterance(bagian.trim());
       u.lang = 'id-ID';
       u.rate = laju;
-      if (pilihan.v) u.voice = pilihan.v;
-      u.pitch = pilihan.nada;
+      if (pilihan) u.voice = pilihan;
       if (i === potongan.length - 1) u.onend = () => { if (nomor === giliran) selesai = true; };
       suara.speak(u);
     });
@@ -82,24 +74,6 @@
     localStorage.setItem('pik-laju', laju);
     tombolLaju.textContent = laju + '×';
     if (aktif) ucapkan(dibacakan);
-  };
-
-  tombolSuara.onclick = () => {
-    const semua = pilihanSuara();
-    nomorSuara = (nomorSuara + 1) % semua.length;
-    localStorage.setItem('pik-suara', nomorSuara);
-    tombolSuara.textContent = `🗣 ${nomorSuara + 1}/${semua.length}`;
-    if (aktif) ucapkan(dibacakan);
-    else {   // contoh singkat supaya bisa memilih
-      const u = new SpeechSynthesisUtterance('Damai sejahtera bagi kamu.');
-      const p = semua[nomorSuara];
-      u.lang = 'id-ID';
-      u.rate = laju;
-      u.pitch = p.nada;
-      if (p.v) u.voice = p.v;
-      suara.cancel();
-      suara.speak(u);
-    }
   };
 
   setInterval(() => {
