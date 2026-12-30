@@ -1,4 +1,4 @@
-const CACHE = 'pik-v30';
+const CACHE = 'pik-v31';
 const INTI = ['./', 'index.html', 'style.css', 'app.js', 'katalog.js', 'cari.js', 'harian.js', 'jurnal.js', 'radio.js', 'app-mode.js', 'manifest.json', 'ikon-192.png', 'ikon-512.png', 'komunitas.js', 'config.js', 'fokus.js', 'tata.js',
   'data/dokumen.json', 'data/kamus.json', 'data/liturgi.json'];
 
