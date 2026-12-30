@@ -92,6 +92,7 @@
     semua[kunci] ||= {};
     semua[kunci][sec.dataset.ayat] ||= new Date().toLocaleDateString('sv');
     localStorage.setItem('pik-ayat', JSON.stringify(semua));
+    jadwalSinkron();
   }
 
   let pilihanBaru = false;
@@ -127,6 +128,7 @@
     if (mode === 'acak') kitabId = pasalLabel = null;
     if (!kitabId && pilihanBaru) { kitabId = $id('kitab').value; pasalLabel = $id('pasal').value; }
     pilihanBaru = false;
+    if (mode === 'urut' && !kitabId && saya) await Promise.race([sinkron().catch(() => {}), new Promise(r => setTimeout(r, 2500))]);
     const penanda = ambilLokal('pik-fokus');
     kitabId ||= penanda.k || $id('kitab').value;
     pasalLabel ||= penanda.p || $id('pasal').value;
@@ -151,7 +153,7 @@
       if (e.intersectionRatio >= .6) {
         mulaiLihat.set(e.target, Date.now());
         if (mode === 'urut' && !ambilLokal('pik-ayat')[kunci]?.[e.target.dataset.ayat])
-          localStorage.setItem('pik-fokus', JSON.stringify({ k: kitab.id, p: pasal.chapter, a: Number(e.target.dataset.urut) }));
+          localStorage.setItem('pik-fokus', JSON.stringify({ k: kitab.id, p: pasal.chapter, a: Number(e.target.dataset.urut), t: Date.now() }));
       } else tandaiDibaca(e.target);
     }), { root: layar, threshold: [0, .6] });
 
@@ -221,12 +223,26 @@
     pengelola = false;
     if (!saya) return;
     pengelola = (await sb.rpc('pik_saya_pengelola')).data === true;
-    const awan = cek(await sb.from('pik_progres').select('data').eq('user_id', saya.id).maybeSingle())?.data?.ayat || {};
+    const simpanan = cek(await sb.from('pik_progres').select('data').eq('user_id', saya.id).maybeSingle())?.data || {};
+    const awan = simpanan.ayat || {};
+    let fokus = ambilLokal('pik-fokus');
+    if (simpanan.fokus?.k && (!fokus.k || (simpanan.fokus.t || 0) > (fokus.t || 0))) {
+      fokus = simpanan.fokus;
+      localStorage.setItem('pik-fokus', JSON.stringify(fokus));
+    }
     const lokal = ambilLokal('pik-ayat');
     for (const [k, v] of Object.entries(awan)) lokal[k] = { ...v, ...lokal[k] };
     localStorage.setItem('pik-ayat', JSON.stringify(lokal));
-    cek(await sb.from('pik_progres').upsert({ user_id: saya.id, data: { ayat: lokal } }));
+    cek(await sb.from('pik_progres').upsert({ user_id: saya.id, data: { ayat: lokal, fokus } }));
   }
+
+  // Kirim beberapa detik setelah membaca, dan saat aplikasi ditinggalkan
+  let tundaSinkron;
+  function jadwalSinkron() {
+    clearTimeout(tundaSinkron);
+    tundaSinkron = setTimeout(() => sinkron().catch(() => {}), 4000);
+  }
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') sinkron().catch(() => {}); });
 
   // ---------- Tab Komunitas ----------
   const ruang = el('section');
