@@ -64,9 +64,8 @@
   // Buka geser ayat begitu data siap
   (async () => {
     const tunggu = ms => new Promise(r => setTimeout(r, ms));
-    for (let i = 0; i < 100 && !$id('pasal').value; i++) await tunggu(100);
-    if (!window.pikSlide || !$id('pasal').value) return;
-    if (matchMedia('(min-width: 768px) and (pointer: fine)').matches) return pilih('Kitab Suci');
+    for (let i = 0; i < 100 && !daftar.length; i++) await tunggu(100);
+    if (!window.pikSlide || !daftar.length) return;
     await Promise.race([window.pikSiap, tunggu(2500)]);
     if (!Object.values(tombol).some(b => b.getAttribute('aria-pressed') === 'true')) await bukaAyat();
   })();
