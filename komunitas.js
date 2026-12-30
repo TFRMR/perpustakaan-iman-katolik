@@ -219,6 +219,58 @@
     saya.avatar_url = url;
   }
 
+  // ---------- Daftar anggota dan profil ----------
+  async function dataOrang() {
+    const orang = cek(await sb.from('pik_profiles').select('id,username,avatar_url').order('dibuat', { ascending: false }).limit(500));
+    const relasi = cek(await sb.from('pik_teman').select('dari,ke,diterima'));
+    const blokir = cek(await sb.from('pik_blokir').select('target')).map(b => b.target);
+    const hubungan = o => relasi.find(r => r.dari === o.id || r.ke === o.id);
+    const status = o => {
+      const r = hubungan(o);
+      return !r ? 'asing' : r.diterima ? 'teman' : r.dari === saya.id ? 'mengikuti' : 'pengikut';
+    };
+    return { semua: orang.filter(o => o.id !== saya.id && !blokir.includes(o.id)), status, hubungan };
+  }
+
+  function petak(daftarO, kolom) {
+    const g = el('div', '', `display:grid;grid-template-columns:repeat(${kolom},minmax(0,1fr));gap:.5rem;margin-top:.5rem`);
+    g.append(...daftarO.map(o => {
+      const b = el('button', '', 'background:none;border:0;padding:0;text-align:center;min-width:0');
+      b.append(avatar(o, 44), el('small', o.username, 'display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:.7rem'));
+      b.onclick = coba(() => halamanProfil(o));
+      return b;
+    }));
+    return g;
+  }
+
+  async function halamanDaftar(teks, daftarO) {
+    const cari = isian('Cari username');
+    const wadah = el('div');
+    const gambar = () => wadah.replaceChildren(petak(daftarO.filter(o => o.username.includes(cari.value.trim().toLowerCase())), 5));
+    cari.oninput = gambar;
+    gambar();
+    ruang.replaceChildren(btn('‹ Kembali', coba(gambarRuang)), el('h3', teks), cari, wadah);
+  }
+
+  async function halamanProfil(o) {
+    const { status, hubungan } = await dataOrang();
+    const s = status(o), r = hubungan(o);
+    const ulang = () => halamanProfil(o);
+    const hapus = async () => cek(await sb.from('pik_teman').delete().eq('dari', r.dari).eq('ke', r.ke));
+    const aksi = el('div', '', 'display:flex;justify-content:center;gap:.6rem');
+    if (s === 'asing') aksi.append(btn('Ikuti', coba(async () => { cek(await sb.from('pik_teman').insert({ ke: o.id })); await ulang(); })));
+    if (s === 'mengikuti') aksi.append(btn('Berhenti mengikuti', coba(async () => { await hapus(); await ulang(); })));
+    if (s === 'pengikut') aksi.append(btn('Ikuti balik', coba(async () => { cek(await sb.from('pik_teman').update({ diterima: true }).eq('dari', o.id).eq('ke', saya.id)); await ulang(); })));
+    if (s === 'teman') aksi.append(btn('✉ Pesan', () => obrolan(o)), btn('Berhenti berteman', coba(async () => {
+      if (!confirm(`Berhenti berteman dengan ${o.username}?`)) return;
+      await hapus();
+      await ulang();
+    })));
+    const kepala = el('div', '', 'text-align:center;margin:1.5rem 0');
+    kepala.append(avatar(o, 96), el('h2', o.username), el('p', s === 'teman' ? 'Saling berteman' : s === 'pengikut' ? 'Mengikutimu' : ''), aksi);
+    ruang.replaceChildren(btn('‹ Kembali', coba(gambarRuang)), kepala);
+  }
+
   async function gambarRuang() {
     if (!sb) return ruang.replaceChildren(el('p', 'Komunitas belum diatur atau sedang offline. Membaca tetap bisa seperti biasa.'));
     if (!saya) {
@@ -246,16 +298,6 @@
         })),
         el('p', 'Jangan pakai PIN ATM. PIN yang lupa tidak bisa dipulihkan sendiri. Pesan tidak dienkripsi ujung ke ujung.', 'font-size:.85rem'));
     }
-    const baris = cek(await sb.from('pik_teman').select('dari,ke,diterima,a:pik_profiles!pik_teman_dari_fkey(id,username,avatar_url),b:pik_profiles!pik_teman_ke_fkey(id,username,avatar_url)'));
-    const daftarTeman = baris.map(t => {
-      const saya_minta = t.dari === saya.id, o = saya_minta ? t.b : t.a, d = el('div', '', 'margin:.6rem 0');
-      d.append(avatar(o), el('span', o.username + ' '));
-      if (t.diterima) d.append(btn('Pesan', () => obrolan(o)));
-      else if (!saya_minta) d.append(btn('Terima', coba(async () => { cek(await sb.from('pik_teman').update({ diterima: true }).eq('dari', t.dari).eq('ke', t.ke)); await gambarRuang(); })));
-      else d.append(el('small', 'menunggu '));
-      d.append(btn('Hapus', coba(async () => { cek(await sb.from('pik_teman').delete().eq('dari', t.dari).eq('ke', t.ke)); await gambarRuang(); })));
-      return d;
-    });
     const cari = isian('Username teman'), baru = isian('Username baru'), pinBaru = isian('PIN baru (6 angka)', 'password'), foto = isian('', 'file');
     foto.accept = 'image/*';
     foto.onchange = coba(async () => { await unggahFoto(foto.files[0]); await gambarRuang(); });
@@ -277,12 +319,17 @@
       })));
     const kepala = el('h2');
     kepala.append(avatar(saya, 48), saya.username);
-    ruang.replaceChildren(kepala, cari, btn('Tambah teman', coba(async () => {
-      const o = cek(await sb.from('pik_profiles').select('id').eq('username', cari.value.trim().toLowerCase()).maybeSingle());
-      if (!o) throw new Error('Username tidak ditemukan');
-      cek(await sb.from('pik_teman').insert({ ke: o.id }));
-      await gambarRuang();
-    })), ...daftarTeman, atur);
+    const { semua, status } = await dataOrang();
+    const teman = semua.filter(o => status(o) === 'teman'), pengikut = semua.filter(o => status(o) === 'pengikut');
+    const judul = (teks, daftarO) => {
+      const d = el('div', '', 'display:flex;justify-content:space-between;align-items:center;margin-top:1.2rem');
+      d.append(el('strong', teks), btn('Selengkapnya', coba(() => halamanDaftar(teks, daftarO))));
+      return d;
+    };
+    ruang.replaceChildren(kepala,
+      judul('Teman', teman), teman.length ? petak(teman.slice(0, 6), 6) : el('small', 'Belum ada teman.'),
+      ...(pengikut.length ? [judul('Mengikutimu', pengikut), petak(pengikut.slice(0, 6), 6)] : []),
+      judul('Semua anggota', semua), petak(semua.slice(0, 10), 5), atur);
     if (pengelola) ruang.append(await panelPengelola());
   }
 
