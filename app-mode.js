@@ -26,7 +26,7 @@
 
   async function bukaAyat() {
     pilih('Ayat');
-    await window.pikSlide();
+    await window.pikSlide(localStorage.getItem('pik-mode') === 'urut' ? undefined : 'acak');
     const tutup = [...document.querySelectorAll('button')].find(b => b.textContent === '✕ Tutup');
     if (tutup) tutup.parentElement.id = 'pik-layar';
   }

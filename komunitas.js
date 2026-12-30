@@ -96,17 +96,52 @@
 
   let pilihanBaru = false;
   for (const i of ['kitab', 'pasal']) $id(i).addEventListener('change', e => { if (e.isTrusted) pilihanBaru = true; });
+  // ---------- Racikan "Untuk Anda" ----------
+  const FAVORIT = ['Mazmur', 'Amsal', 'Matius', 'Markus', 'Lukas', 'Yohanes', 'Roma', '1 Korintus', 'Filipi', 'Yakobus', 'Yesaya'];
+  const sudahTampil = new Set();
+  const undi = a => a[Math.floor(Math.random() * a.length)];
+
+  async function racik(jumlah) {
+    // Minat: kitab yang pernah dibaca, ditandai di jurnal, atau disukai
+    const namaKitab = r => r.replace(/ [^ ]+$/, '');
+    const minat = [...Object.keys(ambilLokal('pik-ayat')), ...Object.keys(ambilLokal('pik-jurnal'))].map(namaKitab);
+    if (sb && saya) minat.push(...((await sb.from('pik_ayat_suka').select('ref').eq('user_id', saya.id).limit(100)).data || []).map(x => namaKitab(x.ref)));
+    const hasil = [], dibaca = ambilLokal('pik-ayat');
+    for (let coba = 0; hasil.length < jumlah && coba < 150; coba++) {
+      const acak = Math.random();
+      const nama = acak < .4 && minat.length ? undi(minat) : acak < .75 ? undi(FAVORIT) : undi(daftar).name;
+      const info = daftar.find(b => b.name === nama) || undi(daftar);
+      const k = await ambil(`kitab/${info.id}.json`);
+      const c = undi(k.chapters), v = undi(c.verses), kunci = `${k.name} ${c.chapter}`, ref = `${kunci}:${v.verse}`;
+      const longgar = coba > 100;   // bila pilihan habis, syarat dilonggarkan
+      if (hasil.some(x => x.ref === ref)) continue;
+      if (!longgar && (sudahTampil.has(ref) || dibaca[kunci]?.[v.verse] || v.text.length < 50 || v.text.length > 260)) continue;
+      sudahTampil.add(ref);
+      hasil.push({ ref, kunci, v, kitabId: k.id, pasal: c.chapter, urut: hasil.length });
+    }
+    return hasil;
+  }
+
   async function slide(kitabId, pasalLabel) {
+    const mode = kitabId === 'acak' ? 'acak' : 'urut';
+    if (mode === 'acak') kitabId = pasalLabel = null;
     if (!kitabId && pilihanBaru) { kitabId = $id('kitab').value; pasalLabel = $id('pasal').value; }
     pilihanBaru = false;
     const penanda = ambilLokal('pik-fokus');
     kitabId ||= penanda.k || $id('kitab').value;
     pasalLabel ||= penanda.p || $id('pasal').value;
-    let kitab;
-    try { kitab = await ambil(`kitab/${kitabId}.json`); } catch (e) { return alert('Kitab belum bisa dimuat'); }
-    const i = Math.max(0, kitab.chapters.findIndex(c => String(c.chapter) === String(pasalLabel)));
-    const pasal = kitab.chapters[i], kunci = `${kitab.name} ${pasal.chapter}`;
-    const refs = pasal.verses.map(v => `${kunci}:${v.verse}`);
+    let kitab, pasal, kunci, i, butir;
+    try {
+      if (mode === 'acak') butir = await racik(12);
+      else {
+        kitab = await ambil(`kitab/${kitabId}.json`);
+        i = Math.max(0, kitab.chapters.findIndex(c => String(c.chapter) === String(pasalLabel)));
+        pasal = kitab.chapters[i];
+        kunci = `${kitab.name} ${pasal.chapter}`;
+        butir = pasal.verses.map((v, urut) => ({ ref: `${kunci}:${v.verse}`, kunci, v, kitabId: kitab.id, pasal: pasal.chapter, urut }));
+      }
+    } catch (e) { return alert('Kitab belum bisa dimuat'); }
+    const refs = butir.map(x => x.ref);
     let suka = [];
     if (sb) suka = (await sb.from('pik_ayat_suka').select('ref,user_id').in('ref', refs)).data || [];
 
@@ -115,15 +150,15 @@
     pengamat = new IntersectionObserver(es => es.forEach(e => {
       if (e.intersectionRatio >= .6) {
         mulaiLihat.set(e.target, Date.now());
-        if (!ambilLokal('pik-ayat')[kunci]?.[e.target.dataset.ayat])
+        if (mode === 'urut' && !ambilLokal('pik-ayat')[kunci]?.[e.target.dataset.ayat])
           localStorage.setItem('pik-fokus', JSON.stringify({ k: kitab.id, p: pasal.chapter, a: Number(e.target.dataset.urut) }));
       } else tandaiDibaca(e.target);
     }), { root: layar, threshold: [0, .6] });
 
     const gayaSlide = 'box-sizing:border-box;height:100%;scroll-snap-align:start;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:3.5rem 1.5rem';
-    const bagian = pasal.verses.map((v, urut) => {
-      const sec = el('section', '', gayaSlide), ref = refs[urut];
-      Object.assign(sec.dataset, { pasal: kunci, ayat: v.verse, urut });
+    const bagian = butir.map(({ ref, kunci: kunciAyat, v, kitabId: idKitab, pasal: noPasal, urut }) => {
+      const sec = el('section', '', gayaSlide);
+      Object.assign(sec.dataset, { pasal: kunciAyat, ayat: v.verse, urut });
       let jumlah = suka.filter(s => s.ref === ref).length;
       let sudah = suka.some(s => s.ref === ref && s.user_id === saya?.id);
       const like = btn('', coba(async () => {
@@ -137,18 +172,21 @@
       gambar();
       const aksi = el('div', '', 'display:flex;gap:.6rem;margin-top:1.5rem');
       aksi.append(like, btn('Komentar', () => sb ? komentar(ref) : alert('Komunitas belum diatur.')));
+      if (mode === 'acak') aksi.append(btn('Baca pasal', () => slide(idKitab, noPasal)));
       sec.append(el('small', ref, 'color:#d9b25a'), el('p', v.text, 'max-width:34rem;max-height:65%;overflow:auto;font-size:clamp(1.2rem,5vw,1.8rem);line-height:1.7'), aksi);
       return sec;
     });
     const akhir = el('section', '', gayaSlide);
-    akhir.append(el('p', `${kunci} selesai.`));
-    if (kitab.chapters[i + 1]) akhir.append(btn('Pasal berikutnya', () => slide(kitab.id, kitab.chapters[i + 1].chapter)));
+    const berikut = mode === 'acak' ? () => slide('acak')
+      : kitab.chapters[i + 1] ? () => slide(kitab.id, kitab.chapters[i + 1].chapter) : null;
+    akhir.append(el('p', mode === 'acak' ? 'Ayat berikutnya…' : `${kunci} selesai.`));
+    if (berikut) akhir.append(btn('Lanjut', berikut));
 
-    if (kitab.chapters[i + 1]) {
+    if (berikut) {
       const lanjut = new IntersectionObserver(es => {
         if (es[0].intersectionRatio < .9 || !akhir.isConnected) return;
         lanjut.disconnect();
-        setTimeout(() => { if (akhir.isConnected && layar.style.display !== 'none') slide(kitab.id, kitab.chapters[i + 1].chapter); }, 700);
+        setTimeout(() => { if (akhir.isConnected && layar.style.display !== 'none') berikut(); }, 700);
       }, { root: layar, threshold: .9 });
       setTimeout(() => lanjut.observe(akhir), 0);
     }
@@ -162,12 +200,19 @@
       sinkron().catch(() => {});
     });
     tutup.style.cssText = 'position:fixed;top:.8rem;right:.8rem;z-index:1;background:#0f2a20';
-    layar.replaceChildren(tutup, ...bagian, akhir);
+    // Pilihan mode di kiri atas
+    const pilihan = el('div', '', 'position:fixed;top:.6rem;left:.6rem;z-index:1;display:flex;gap:.3rem');
+    for (const [nama, nilai] of [['Untuk Anda', 'acak'], ['Lanjutkan', 'urut']]) {
+      const b = btn(nama, () => { localStorage.setItem('pik-mode', nilai); slide(nilai === 'acak' ? 'acak' : undefined); });
+      b.style.cssText = `font-size:.75rem;background:${mode === nilai ? '#d9b25a' : '#0f2a20'};color:${mode === nilai ? '#10241b' : '#a9b8a4'}`;
+      pilihan.append(b);
+    }
+    layar.replaceChildren(tutup, pilihan, ...bagian, akhir);
     layar.style.display = 'block';
     document.dispatchEvent(new Event('pik-slide'));
     document.body.style.overflow = 'hidden';
     const dibaca = ambilLokal('pik-ayat')[kunci] || {};
-    bagian[Math.max(0, pasal.verses.findIndex(v => !dibaca[v.verse]))].scrollIntoView();
+    bagian[mode === 'acak' ? 0 : Math.max(0, pasal.verses.findIndex(v => !dibaca[v.verse]))]?.scrollIntoView();
     bagian.forEach(s => pengamat.observe(s));
   }
 
