@@ -221,9 +221,12 @@
 
   // ---------- Daftar anggota dan profil ----------
   async function dataOrang() {
-    const orang = cek(await sb.from('pik_profiles').select('id,username,avatar_url').order('dibuat', { ascending: false }).limit(500));
-    const relasi = cek(await sb.from('pik_teman').select('dari,ke,diterima'));
-    const blokir = cek(await sb.from('pik_blokir').select('target')).map(b => b.target);
+    const [orang, relasi, terblokir] = (await Promise.all([
+      sb.from('pik_profiles').select('id,username,avatar_url').order('dibuat', { ascending: false }).limit(500),
+      sb.from('pik_teman').select('dari,ke,diterima'),
+      sb.from('pik_blokir').select('target')
+    ])).map(cek);
+    const blokir = terblokir.map(b => b.target);
     const hubungan = o => relasi.find(r => r.dari === o.id || r.ke === o.id);
     const status = o => {
       const r = hubungan(o);
@@ -302,9 +305,11 @@
 
   async function bagianDoa(o, ulang) {
     const kotak = el('div', '', 'margin-top:1.2rem'), milik = o.id === saya.id;
-    const p = cek(await sb.from('pik_pegangan').select('ref,alasan').eq('user_id', o.id).maybeSingle());
-    const intensi = cek(await sb.from('pik_intensi').select(PILIH_INTENSI).eq('user_id', o.id).order('id', { ascending: false }));
-    const doa = await ambilDoa();
+    const [p, intensi, doa] = await Promise.all([
+      sb.from('pik_pegangan').select('ref,alasan').eq('user_id', o.id).maybeSingle().then(cek),
+      sb.from('pik_intensi').select(PILIH_INTENSI).eq('user_id', o.id).order('id', { ascending: false }).then(cek),
+      ambilDoa()
+    ]);
     if (p) kotak.append(el('p', `📌 ${p.ref}${p.alasan ? ' · ' + p.alasan : ''}`, 'text-align:center;color:#d9b25a'));
     if (intensi.length) kotak.append(el('strong', 'Intensi doa'), ...intensi.map(x => kartuIntensi(x, doa, ulang)));
     if (!milik) return kotak;
@@ -326,8 +331,10 @@
 
   // Intensi terbaru dari orang lain, di halaman Profil
   async function intensiSesama(ulang) {
-    const data = cek(await sb.from('pik_intensi').select(PILIH_INTENSI).neq('user_id', saya.id).order('id', { ascending: false }).limit(5));
-    const doa = await ambilDoa();
+    const [data, doa] = await Promise.all([
+      sb.from('pik_intensi').select(PILIH_INTENSI).neq('user_id', saya.id).order('id', { ascending: false }).limit(5).then(cek),
+      ambilDoa()
+    ]);
     const kotak = el('div', '', 'margin-top:1.2rem');
     if (data.length) kotak.append(el('strong', 'Mohon didoakan'), ...data.map(x => kartuIntensi(x, doa, ulang)));
     return kotak;
@@ -381,6 +388,7 @@
       })));
     const kepala = el('h2');
     kepala.append(avatar(saya, 48), saya.username);
+    if (!ruang.hasChildNodes()) ruang.replaceChildren(el('p', 'Memuat profil…', 'text-align:center'));
     const { semua, status } = await dataOrang();
     const teman = semua.filter(o => status(o) === 'teman'), pengikut = semua.filter(o => status(o) === 'pengikut');
     const judul = (teks, daftarO) => {
@@ -392,10 +400,12 @@
       judul('Teman', teman), teman.length ? petak(teman.slice(0, 6), 6) : el('small', 'Belum ada teman.'),
       ...(pengikut.length ? [judul('Mengikutimu', pengikut), petak(pengikut.slice(0, 6), 6)] : []),
       judul('Semua anggota', semua), petak(semua.slice(0, 10), 5), atur);
-    try {
-      atur.before(await bagianDoa(saya, gambarRuang), await intensiSesama(gambarRuang));
-    } catch (e) { atur.before(el('small', 'Fitur doa belum aktif. Jalankan doa.sql.')); }
-    if (pengelola) ruang.append(await panelPengelola());
+    const tempatDoa = el('div', 'Memuat doa…');
+    atur.before(tempatDoa);
+    Promise.all([bagianDoa(saya, gambarRuang), intensiSesama(gambarRuang)])
+      .then(bagian => tempatDoa.replaceChildren(...bagian))
+      .catch(() => { tempatDoa.textContent = 'Fitur doa belum bisa dimuat.'; });
+    if (pengelola) panelPengelola().then(panel => ruang.append(panel)).catch(() => {});
   }
 
   // ---------- Panel pengelola ----------
