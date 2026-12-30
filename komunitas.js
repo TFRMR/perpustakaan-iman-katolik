@@ -93,7 +93,11 @@
     localStorage.setItem('pik-ayat', JSON.stringify(semua));
   }
 
+  let pilihanBaru = false;
+  for (const i of ['kitab', 'pasal']) $id(i).addEventListener('change', e => { if (e.isTrusted) pilihanBaru = true; });
   async function slide(kitabId, pasalLabel) {
+    if (!kitabId && pilihanBaru) { kitabId = $id('kitab').value; pasalLabel = $id('pasal').value; }
+    pilihanBaru = false;
     const penanda = ambilLokal('pik-fokus');
     kitabId ||= penanda.k || $id('kitab').value;
     pasalLabel ||= penanda.p || $id('pasal').value;
@@ -138,6 +142,15 @@
     const akhir = el('section', '', gayaSlide);
     akhir.append(el('p', `${kunci} selesai.`));
     if (kitab.chapters[i + 1]) akhir.append(btn('Pasal berikutnya', () => slide(kitab.id, kitab.chapters[i + 1].chapter)));
+
+    if (kitab.chapters[i + 1]) {
+      const lanjut = new IntersectionObserver(es => {
+        if (es[0].intersectionRatio < .9 || !akhir.isConnected) return;
+        lanjut.disconnect();
+        setTimeout(() => { if (akhir.isConnected && layar.style.display !== 'none') slide(kitab.id, kitab.chapters[i + 1].chapter); }, 700);
+      }, { root: layar, threshold: .9 });
+      setTimeout(() => lanjut.observe(akhir), 0);
+    }
 
     const tutup = btn('✕ Tutup', () => {
       mulaiLihat.forEach((t, s) => tandaiDibaca(s));
@@ -300,7 +313,8 @@
   // ---------- Mulai ----------
   const fokus = [...document.querySelectorAll('#ruang-kitab button')].find(b => b.textContent === 'Mode Fokus');
   if (fokus) fokus.onclick = () => slide();
-  (async () => {
+  window.pikSlide = slide;
+  window.pikSiap = (async () => {
     await muatSkrip('config.js');
     if (!window.PIK?.url) return;
     await muatSkrip('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js');
