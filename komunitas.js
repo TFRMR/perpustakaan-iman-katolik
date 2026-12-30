@@ -356,7 +356,22 @@
     ruang.replaceChildren(btn('‹ Kembali', coba(gambarRuang)), el('h3', teks), cari, wadah);
   }
 
+  // Tamu: satu baris avatar anggota di bawah kolom masuk
+  async function barisTamu(penanda) {
+    const semua = cek(await sb.from('pik_profiles').select('id,username,avatar_url').order('dibuat', { ascending: false }).limit(500));
+    if (saya || !penanda.isConnected || !semua.length) return;   // halaman sudah berganti
+    const judul = el('div', '', 'display:flex;justify-content:space-between;align-items:center;margin-top:1.5rem');
+    judul.append(el('strong', 'Anggota'), btn('Lihat selengkapnya', coba(() => halamanDaftar('Semua anggota', semua))));
+    ruang.append(judul, petak(semua.slice(0, 6), 6));
+  }
+
   async function halamanProfil(o) {
+    if (!saya) {   // tamu hanya melihat nama dan foto
+      const kepalaTamu = el('div', '', 'text-align:center;margin:1.5rem 0');
+      kepalaTamu.append(avatar(o, 96), el('h2', o.username), el('p', 'Masuk atau daftar untuk mengikuti dan mendoakan.'));
+      ruang.replaceChildren(btn('‹ Kembali', coba(gambarRuang)), kepalaTamu);
+      return;
+    }
     const { status, hubungan } = await dataOrang();
     const s = status(o), r = hubungan(o);
     const ulang = () => halamanProfil(o);
@@ -451,7 +466,7 @@
         if (!/^\d{6}$/.test(pin.value)) throw new Error('PIN harus 6 angka');
         return nama.value.trim().toLowerCase();
       };
-      return ruang.replaceChildren(el('h2', 'Masuk'), nama, pin,
+      ruang.replaceChildren(el('h2', 'Masuk'), nama, pin,
         btn('Masuk', coba(async () => {
           const email = cek(await sb.rpc('pik_email_masuk', { nama: periksa() }));
           if (!email) throw new Error('Username atau PIN salah');
@@ -467,6 +482,8 @@
           await gambarRuang();
         })),
         el('p', 'Jangan pakai PIN ATM. PIN yang lupa tidak bisa dipulihkan sendiri. Pesan tidak dienkripsi ujung ke ujung.', 'font-size:.85rem'));
+      barisTamu(nama).catch(() => {});
+      return;
     }
     const cari = isian('Username teman'), baru = isian('Username baru'), pinBaru = isian('PIN baru (6 angka)', 'password'), foto = isian('', 'file');
     foto.accept = 'image/*';
