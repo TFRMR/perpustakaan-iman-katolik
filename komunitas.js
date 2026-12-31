@@ -361,7 +361,7 @@
     const semua = cek(await sb.from('pik_profiles').select('id,username,avatar_url').order('dibuat', { ascending: false }).limit(500));
     if (saya || !penanda.isConnected || !semua.length) return;   // halaman sudah berganti
     const judul = el('div', '', 'display:flex;justify-content:space-between;align-items:center;margin-top:1.5rem');
-    judul.append(el('strong', 'Anggota'), btn('Lihat selengkapnya', coba(() => halamanDaftar('Semua anggota', semua))));
+    judul.append(el('strong', 'Sahabat'), btn('Lihat selengkapnya', coba(() => halamanDaftar('Semua sahabat', semua))));
     ruang.append(judul, petak(semua.slice(0, 6), 6));
   }
 
@@ -408,7 +408,7 @@
     d.append(avatar(x.pik_profiles, 24), el('strong', x.pik_profiles.username), el('div', x.isi));
     if (x.user_id === saya.id) {
       const pendoa = doa.filter(a => a.intensi_id === x.id).map(a => a.pik_profiles?.username).filter(Boolean);
-      d.append(el('small', `${x.untuk === 'semua' ? 'Untuk semua anggota' : 'Untuk teman'}${pendoa.length ? ' · Didoakan oleh ' + pendoa.join(', ') : ''} `));
+      d.append(el('small', `${x.untuk === 'semua' ? 'Untuk semua sahabat' : 'Untuk teman'}${pendoa.length ? ' · Didoakan oleh ' + pendoa.join(', ') : ''} `));
     } else {
       const sudah = doa.some(a => a.intensi_id === x.id && a.user_id === saya.id);
       const t = btn(sudah ? '🙏 Sudah kudoakan' : '🙏 Aku doakan', coba(async () => {
@@ -444,7 +444,7 @@
     ref.value = p?.ref || ''; alasan.value = p?.alasan || '';
     const isi = isian('Mohon doa untuk…'), untuk = el('select');
     isi.maxLength = 200;
-    untuk.append(new Option('Hanya teman', 'teman'), new Option('Semua anggota', 'semua'));
+    untuk.append(new Option('Hanya teman', 'teman'), new Option('Semua sahabat', 'semua'));
     const tulis = el('details');
     tulis.append(el('summary', 'Tulis ayat pegangan atau intensi'),
       ref, alasan, btn('Simpan ayat', coba(async () => { cek(await sb.from('pik_pegangan').upsert({ user_id: saya.id, ref: ref.value.trim(), alasan: alasan.value.trim() })); await ulang(); })),
@@ -526,7 +526,7 @@
     ruang.replaceChildren(kepala,
       judul('Teman', teman), teman.length ? petak(teman.slice(0, 6), 6) : el('small', 'Belum ada teman.'),
       ...(pengikut.length ? [judul('Mengikutimu', pengikut), petak(pengikut.slice(0, 6), 6)] : []),
-      judul('Semua anggota', semua), petak(semua.slice(0, 10), 5), atur);
+      judul('Semua sahabat', semua), petak(semua.slice(0, 10), 5), atur);
     const tempatDoa = el('div', 'Memuat doa…');
     atur.before(tempatDoa);
     Promise.all([bagianDoa(saya, gambarRuang), intensiSesama(gambarRuang)])
