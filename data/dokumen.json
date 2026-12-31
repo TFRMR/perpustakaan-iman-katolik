@@ -16,145 +16,185 @@
     "judul": "Nicea I",
     "ket": "325",
     "kelompok": "21 konsili",
-    "ringkasan": "Menegaskan keilahian Putra melawan Arianisme dan merumuskan syahadat awal."
+    "ringkasan": "Menegaskan keilahian Putra melawan Arianisme dan merumuskan syahadat awal.",
+    "tautan": "https://www.imankatolik.or.id/nicea1.html",
+    "label": "Baca di Iman Katolik"
    },
    {
     "judul": "Konstantinopel I",
     "ket": "381",
     "kelompok": "21 konsili",
-    "ringkasan": "Menegaskan keilahian Roh Kudus dan melengkapi syahadat."
+    "ringkasan": "Menegaskan keilahian Roh Kudus dan melengkapi syahadat.",
+    "tautan": "https://www.imankatolik.or.id/Const1.html",
+    "label": "Baca di Iman Katolik"
    },
    {
     "judul": "Efesus",
     "ket": "431",
     "kelompok": "21 konsili",
-    "ringkasan": "Mengakui Maria sebagai Bunda Allah (Theotokos)."
+    "ringkasan": "Mengakui Maria sebagai Bunda Allah (Theotokos).",
+    "tautan": "https://www.imankatolik.or.id/efe.html",
+    "label": "Baca di Iman Katolik"
    },
    {
     "judul": "Khalsedon",
     "ket": "451",
     "kelompok": "21 konsili",
-    "ringkasan": "Kristus satu pribadi dalam dua kodrat, ilahi dan manusiawi."
+    "ringkasan": "Kristus satu pribadi dalam dua kodrat, ilahi dan manusiawi.",
+    "tautan": "https://www.imankatolik.or.id/chal.html",
+    "label": "Baca di Iman Katolik"
    },
    {
     "judul": "Konstantinopel II",
     "ket": "553",
     "kelompok": "21 konsili",
-    "ringkasan": "Meneguhkan ajaran kristologi dan menolak Tiga Bab."
+    "ringkasan": "Meneguhkan ajaran kristologi dan menolak Tiga Bab.",
+    "tautan": "https://www.imankatolik.or.id/Const2.html",
+    "label": "Baca di Iman Katolik"
    },
    {
     "judul": "Konstantinopel III",
     "ket": "680–681",
     "kelompok": "21 konsili",
-    "ringkasan": "Kristus memiliki dua kehendak, ilahi dan manusiawi."
+    "ringkasan": "Kristus memiliki dua kehendak, ilahi dan manusiawi.",
+    "tautan": "https://www.imankatolik.or.id/Const3.html",
+    "label": "Baca di Iman Katolik"
    },
    {
     "judul": "Nicea II",
     "ket": "787",
     "kelompok": "21 konsili",
-    "ringkasan": "Membela penghormatan terhadap ikon dan gambar suci."
+    "ringkasan": "Membela penghormatan terhadap ikon dan gambar suci.",
+    "tautan": "https://www.imankatolik.or.id/nicea2.html",
+    "label": "Baca di Iman Katolik"
    },
    {
     "judul": "Konstantinopel IV",
     "ket": "869–870",
     "kelompok": "21 konsili",
-    "ringkasan": "Menangani perkara Patriark Photius."
+    "ringkasan": "Menangani perkara Patriark Photius.",
+    "tautan": "https://www.imankatolik.or.id/Const4.html",
+    "label": "Baca di Iman Katolik"
    },
    {
     "judul": "Lateran I",
     "ket": "1123",
     "kelompok": "21 konsili",
-    "ringkasan": "Meneguhkan penyelesaian sengketa pelantikan uskup."
+    "ringkasan": "Meneguhkan penyelesaian sengketa pelantikan uskup.",
+    "tautan": "https://www.imankatolik.or.id/lat1.html",
+    "label": "Baca di Iman Katolik"
    },
    {
     "judul": "Lateran II",
     "ket": "1139",
     "kelompok": "21 konsili",
-    "ringkasan": "Pembaruan disiplin klerus dan mengakhiri perpecahan kepausan."
+    "ringkasan": "Pembaruan disiplin klerus dan mengakhiri perpecahan kepausan.",
+    "tautan": "https://www.imankatolik.or.id/lat2.html",
+    "label": "Baca di Iman Katolik"
    },
    {
     "judul": "Lateran III",
     "ket": "1179",
     "kelompok": "21 konsili",
-    "ringkasan": "Mengatur pemilihan Paus dengan dua pertiga suara kardinal."
+    "ringkasan": "Mengatur pemilihan Paus dengan dua pertiga suara kardinal.",
+    "tautan": "https://www.imankatolik.or.id/lat3.html",
+    "label": "Baca di Iman Katolik"
    },
    {
     "judul": "Lateran IV",
     "ket": "1215",
     "kelompok": "21 konsili",
-    "ringkasan": "Memakai istilah transubstansiasi serta mewajibkan pengakuan dosa dan komuni tahunan."
+    "ringkasan": "Memakai istilah transubstansiasi serta mewajibkan pengakuan dosa dan komuni tahunan.",
+    "tautan": "https://www.imankatolik.or.id/lat4.html",
+    "label": "Baca di Iman Katolik"
    },
    {
     "judul": "Lyon I",
     "ket": "1245",
     "kelompok": "21 konsili",
-    "ringkasan": "Membahas perselisihan dengan Kaisar Frederik II."
+    "ringkasan": "Membahas perselisihan dengan Kaisar Frederik II.",
+    "tautan": "https://www.imankatolik.or.id/lyon1.html",
+    "label": "Baca di Iman Katolik"
    },
    {
     "judul": "Lyon II",
     "ket": "1274",
     "kelompok": "21 konsili",
-    "ringkasan": "Upaya persatuan dengan Gereja Timur dan aturan konklaf."
+    "ringkasan": "Upaya persatuan dengan Gereja Timur dan aturan konklaf.",
+    "tautan": "https://www.imankatolik.or.id/lyon2.html",
+    "label": "Baca di Iman Katolik"
    },
    {
     "judul": "Vienne",
     "ket": "1311–1312",
     "kelompok": "21 konsili",
-    "ringkasan": "Membubarkan Ordo Kenisah."
+    "ringkasan": "Membubarkan Ordo Kenisah.",
+    "tautan": "https://www.imankatolik.or.id/viane.html",
+    "label": "Baca di Iman Katolik"
    },
    {
     "judul": "Konstanz",
     "ket": "1414–1418",
     "kelompok": "21 konsili",
-    "ringkasan": "Mengakhiri Skisma Barat."
+    "ringkasan": "Mengakhiri Skisma Barat.",
+    "tautan": "https://www.imankatolik.or.id/Constance.html",
+    "label": "Baca di Iman Katolik"
    },
    {
     "judul": "Florence",
     "ket": "1431–1445",
     "kelompok": "21 konsili",
-    "ringkasan": "Upaya persatuan dengan Gereja-Gereja Timur."
+    "ringkasan": "Upaya persatuan dengan Gereja-Gereja Timur.",
+    "tautan": "https://www.imankatolik.or.id/florence.html",
+    "label": "Baca di Iman Katolik"
    },
    {
     "judul": "Lateran V",
     "ket": "1512–1517",
     "kelompok": "21 konsili",
-    "ringkasan": "Agenda pembaruan Gereja menjelang Reformasi."
+    "ringkasan": "Agenda pembaruan Gereja menjelang Reformasi.",
+    "tautan": "https://www.imankatolik.or.id/lat5.html",
+    "label": "Baca di Iman Katolik"
    },
    {
     "judul": "Trente",
     "ket": "1545–1563",
     "kelompok": "21 konsili",
-    "ringkasan": "Menjawab Reformasi: pembenaran, sakramen, Kitab Suci dan Tradisi."
+    "ringkasan": "Menjawab Reformasi: pembenaran, sakramen, Kitab Suci dan Tradisi.",
+    "tautan": "https://www.imankatolik.or.id/trent.html",
+    "label": "Baca di Iman Katolik"
    },
    {
     "judul": "Vatikan I",
     "ket": "1869–1870",
     "kelompok": "21 konsili",
-    "ringkasan": "Iman dan akal budi, serta infalibilitas Paus."
+    "ringkasan": "Iman dan akal budi, serta infalibilitas Paus.",
+    "tautan": "https://www.imankatolik.or.id/kv1.html",
+    "label": "Baca di Iman Katolik"
    },
    {
     "judul": "Vatikan II",
     "ket": "1962–1965",
     "kelompok": "21 konsili",
     "ringkasan": "Pembaruan hidup Gereja dan hubungannya dengan dunia modern.",
-    "tautan": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/index.htm",
-    "label": "Dokumen di Vatican.va"
+    "tautan": "https://www.imankatolik.or.id/kv2.html",
+    "label": "Baca di Iman Katolik"
    },
    {
     "judul": "Dei Verbum",
     "ket": "Konstitusi dogmatis, 1965",
     "kelompok": "Dokumen Vatikan II",
     "ringkasan": "Tentang wahyu ilahi, Kitab Suci, dan Tradisi.",
-    "tautan": "https://www.dokpenkwi.org/wp-content/uploads/2020/01/Seri-Dokumen-Gerejawi-No-8-DEI-VERBUM.pdf",
-    "label": "PDF Indonesia (Dokpen KWI)"
+    "tautan": "https://www.imankatolik.or.id/kvii.php",
+    "label": "Pilih dokumennya di Iman Katolik"
    },
    {
     "judul": "Sacrosanctum Concilium",
     "ket": "Konstitusi liturgi, 1963",
     "kelompok": "Dokumen Vatikan II",
     "ringkasan": "Pembaruan liturgi dan partisipasi aktif umat.",
-    "tautan": "https://www.dokpenkwi.org/wp-content/uploads/2020/02/Seri-Dokumen-Gerejawi-No-9-SACROSANCTUM-CONCILIUM.pdf",
-    "label": "PDF Indonesia (Dokpen KWI)"
+    "tautan": "https://www.imankatolik.or.id/kvii.php",
+    "label": "Pilih dokumennya di Iman Katolik"
    }
   ]
  },
@@ -190,110 +230,112 @@
     "ket": "1891",
     "kelompok": "Ensiklik Paus Leo XIII",
     "ringkasan": "Hak pekerja, milik pribadi, dan keadilan sosial.",
-    "tautan": "https://www.vatican.va/content/leo-xiii/en/encyclicals/documents/hf_l-xiii_enc_15051891_rerum-novarum.html",
-    "label": "Baca di Vatican.va (Inggris)"
+    "tautan": "https://www.imankatolik.or.id/ensiklik.html",
+    "label": "Daftar ensiklik di Iman Katolik"
    },
    {
     "judul": "Mystici Corporis Christi",
     "ket": "1943",
     "kelompok": "Ensiklik Paus Pius XII",
     "ringkasan": "Gereja sebagai Tubuh Mistik Kristus.",
-    "tautan": "https://www.vatican.va/offices/papal_docs_list.html",
-    "label": "Daftar di Vatican.va"
+    "tautan": "https://www.imankatolik.or.id/ensiklik.html",
+    "label": "Daftar ensiklik di Iman Katolik"
    },
    {
     "judul": "Mediator Dei",
     "ket": "1947",
     "kelompok": "Ensiklik Paus Pius XII",
     "ringkasan": "Makna dan hakikat liturgi.",
-    "tautan": "https://www.vatican.va/offices/papal_docs_list.html",
-    "label": "Daftar di Vatican.va"
+    "tautan": "https://www.imankatolik.or.id/ensiklik.html",
+    "label": "Daftar ensiklik di Iman Katolik"
    },
    {
     "judul": "Mater et Magistra",
     "ket": "1961",
     "kelompok": "Ensiklik Paus Yohanes XXIII",
     "ringkasan": "Gereja dan kemajuan sosial, termasuk nasib petani.",
-    "tautan": "https://www.vatican.va/offices/papal_docs_list.html",
-    "label": "Daftar di Vatican.va"
+    "tautan": "https://www.imankatolik.or.id/ensiklik.html",
+    "label": "Daftar ensiklik di Iman Katolik"
    },
    {
     "judul": "Pacem in Terris",
     "ket": "1963",
     "kelompok": "Ensiklik Paus Yohanes XXIII",
     "ringkasan": "Perdamaian berdasarkan kebenaran, keadilan, kasih, dan kebebasan.",
-    "tautan": "https://www.vatican.va/offices/papal_docs_list.html",
-    "label": "Daftar di Vatican.va"
+    "tautan": "https://www.imankatolik.or.id/ensiklik.html",
+    "label": "Daftar ensiklik di Iman Katolik"
    },
    {
     "judul": "Mysterium Fidei",
     "ket": "1965",
     "kelompok": "Ensiklik Paus Paulus VI",
     "ringkasan": "Ajaran tentang Ekaristi dan kehadiran nyata Kristus.",
-    "tautan": "https://www.vatican.va/offices/papal_docs_list.html",
-    "label": "Daftar di Vatican.va"
+    "tautan": "https://www.imankatolik.or.id/ensiklik.html",
+    "label": "Daftar ensiklik di Iman Katolik"
    },
    {
     "judul": "Humanae Vitae",
     "ket": "1968",
     "kelompok": "Ensiklik Paus Paulus VI",
     "ringkasan": "Cinta suami istri dan penerusan kehidupan.",
-    "tautan": "https://www.vatican.va/content/paul-vi/en/encyclicals/documents/hf_p-vi_enc_25071968_humanae-vitae.html",
-    "label": "Baca di Vatican.va (Inggris)"
+    "tautan": "https://www.imankatolik.or.id/ensiklik.html",
+    "label": "Daftar ensiklik di Iman Katolik"
    },
    {
     "judul": "Redemptor Hominis",
     "ket": "1979",
     "kelompok": "Ensiklik Paus Yohanes Paulus II",
     "ringkasan": "Kristus Penebus dan martabat manusia.",
-    "tautan": "https://www.vatican.va/offices/papal_docs_list.html",
-    "label": "Daftar di Vatican.va"
+    "tautan": "https://www.imankatolik.or.id/ensiklik.html",
+    "label": "Daftar ensiklik di Iman Katolik"
    },
    {
     "judul": "Veritatis Splendor",
     "ket": "1993",
     "kelompok": "Ensiklik Paus Yohanes Paulus II",
     "ringkasan": "Dasar ajaran moral: kebenaran dan kebebasan.",
-    "tautan": "https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html",
-    "label": "Baca di Vatican.va (Inggris)"
+    "tautan": "https://www.imankatolik.or.id/ensiklik.html",
+    "label": "Daftar ensiklik di Iman Katolik"
    },
    {
     "judul": "Evangelium Vitae",
     "ket": "1995",
     "kelompok": "Ensiklik Paus Yohanes Paulus II",
     "ringkasan": "Nilai dan keluhuran hidup manusia.",
-    "tautan": "https://www.vatican.va/offices/papal_docs_list.html",
-    "label": "Daftar di Vatican.va"
+    "tautan": "https://www.imankatolik.or.id/ensiklik.html",
+    "label": "Daftar ensiklik di Iman Katolik"
    },
    {
     "judul": "Fides et Ratio",
     "ket": "1998",
     "kelompok": "Ensiklik Paus Yohanes Paulus II",
     "ringkasan": "Hubungan iman dan akal budi.",
-    "tautan": "https://www.vatican.va/offices/papal_docs_list.html",
-    "label": "Daftar di Vatican.va"
+    "tautan": "https://www.imankatolik.or.id/ensiklik.html",
+    "label": "Daftar ensiklik di Iman Katolik"
    },
    {
     "judul": "Deus Caritas Est",
     "ket": "2005",
     "kelompok": "Ensiklik Paus Benediktus XVI",
     "ringkasan": "Allah adalah kasih, dan pelayanan kasih Gereja.",
-    "tautan": "https://www.vatican.va/offices/papal_docs_list.html",
-    "label": "Daftar di Vatican.va"
+    "tautan": "https://www.imankatolik.or.id/ensiklik.html",
+    "label": "Daftar ensiklik di Iman Katolik"
    },
    {
     "judul": "Spe Salvi",
     "ket": "2007",
     "kelompok": "Ensiklik Paus Benediktus XVI",
     "ringkasan": "Harapan Kristiani.",
-    "tautan": "https://www.vatican.va/offices/papal_docs_list.html",
-    "label": "Daftar di Vatican.va"
+    "tautan": "https://www.imankatolik.or.id/ensiklik.html",
+    "label": "Daftar ensiklik di Iman Katolik"
    },
    {
     "judul": "Caritas in Veritate",
     "ket": "2009",
     "kelompok": "Ensiklik Paus Benediktus XVI",
-    "ringkasan": "Pembangunan manusia seutuhnya dalam kasih dan kebenaran."
+    "ringkasan": "Pembangunan manusia seutuhnya dalam kasih dan kebenaran.",
+    "tautan": "https://www.imankatolik.or.id/ensiklik.html",
+    "label": "Daftar ensiklik di Iman Katolik"
    },
    {
     "judul": "Lumen Fidei",
@@ -399,8 +441,8 @@
    {
     "judul": "Katekismus Gereja Katolik",
     "ringkasan": "Rangkuman resmi iman dan moral Katolik.",
-    "tautan": "https://www.vatican.va/archive/ccc/index.htm",
-    "label": "Baca di Vatican.va"
+    "tautan": "https://www.imankatolik.or.id/katekismus.php",
+    "label": "Cari di Iman Katolik"
    },
    {
     "judul": "Kompendium KGK",
@@ -429,20 +471,34 @@
   "kategori": "5. Doktrin dan Dogma",
   "isi": [
    {
+    "judul": "Syahadat Para Rasul",
+    "ringkasan": "Pengakuan iman singkat yang diwariskan dari para rasul.",
+    "tautan": "https://www.imankatolik.or.id/credopararasul.html",
+    "label": "Baca di Iman Katolik"
+   },
+   {
     "judul": "Syahadat Nicea-Konstantinopel",
-    "ringkasan": "Pengakuan iman yang didoakan dalam Misa."
+    "ringkasan": "Pengakuan iman yang didoakan dalam Misa.",
+    "tautan": "https://www.imankatolik.or.id/credotrente.html",
+    "label": "Baca di Iman Katolik"
    },
    {
     "judul": "Syahadat Athanasius",
-    "ringkasan": "Pengakuan iman tentang Tritunggal dan Inkarnasi."
+    "ringkasan": "Pengakuan iman tentang Tritunggal dan Inkarnasi.",
+    "tautan": "https://www.imankatolik.or.id/credotathanasius.html",
+    "label": "Baca di Iman Katolik"
    },
    {
     "judul": "Maria Dikandung Tanpa Noda",
-    "ringkasan": "Dogma tahun 1854: Maria bebas dari dosa asal sejak dikandung."
+    "ringkasan": "Dogma tahun 1854: Maria bebas dari dosa asal sejak dikandung.",
+    "tautan": "https://www.imankatolik.or.id/maria-dikandung-tanpa-noda.html",
+    "label": "Baca di Iman Katolik"
    },
    {
     "judul": "Maria Diangkat ke Surga",
-    "ringkasan": "Dogma tahun 1950: Maria diangkat jiwa dan raga ke surga."
+    "ringkasan": "Dogma tahun 1950: Maria diangkat jiwa dan raga ke surga.",
+    "tautan": "https://www.imankatolik.or.id/maria-diangkat-kesurga.html",
+    "label": "Baca di Iman Katolik"
    },
    {
     "judul": "Dogma Kristologi"
@@ -470,13 +526,17 @@
     "ringkasan": "Ibadat harian Gereja."
    },
    {
-    "judul": "Kalender Liturgi"
+    "judul": "Kalender Liturgi",
+    "tautan": "https://www.imankatolik.or.id/kalenderliturgi.html",
+    "label": "Buka di Iman Katolik"
    },
    {
     "judul": "Tata Cara Baptis"
    },
    {
-    "judul": "Tata Cara Perkawinan"
+    "judul": "Tata Cara Perkawinan",
+    "tautan": "https://www.imankatolik.or.id/tatacara-perkawinan-katolik.html",
+    "label": "Baca di Iman Katolik"
    },
    {
     "judul": "Tata Cara Tahbisan"
@@ -486,7 +546,9 @@
    },
    {
     "judul": "Pedoman Umum Misale Romawi",
-    "ringkasan": "Petunjuk tata cara merayakan Misa."
+    "ringkasan": "Petunjuk tata cara merayakan Misa.",
+    "tautan": "https://www.imankatolik.or.id/kvii.php",
+    "label": "Pilih dokumennya di Iman Katolik"
    },
    {
     "judul": "Caeremoniale Episcoporum"
@@ -500,8 +562,8 @@
     "judul": "Kitab Hukum Kanonik",
     "ket": "1983",
     "ringkasan": "Hukum Gereja Latin.",
-    "tautan": "https://www.vatican.va/archive/ENG1104/",
-    "label": "Baca di Vatican.va (Inggris)"
+    "tautan": "https://www.imankatolik.or.id/khk.php",
+    "label": "Cari di Iman Katolik"
    },
    {
     "judul": "Kanon Gereja-Gereja Timur (CCEO)",
@@ -533,15 +595,15 @@
     "judul": "Rerum Novarum",
     "ket": "1891",
     "ringkasan": "Hak pekerja, milik pribadi, dan keadilan sosial.",
-    "tautan": "https://www.vatican.va/content/leo-xiii/en/encyclicals/documents/hf_l-xiii_enc_15051891_rerum-novarum.html",
-    "label": "Baca di Vatican.va (Inggris)"
+    "tautan": "https://www.imankatolik.or.id/ensiklik.html",
+    "label": "Daftar ensiklik di Iman Katolik"
    },
    {
     "judul": "Mater et Magistra",
     "ket": "1961",
     "ringkasan": "Gereja dan kemajuan sosial, termasuk nasib petani.",
-    "tautan": "https://www.vatican.va/offices/papal_docs_list.html",
-    "label": "Daftar di Vatican.va"
+    "tautan": "https://www.imankatolik.or.id/ensiklik.html",
+    "label": "Daftar ensiklik di Iman Katolik"
    },
    {
     "judul": "Populorum Progressio",
@@ -573,7 +635,9 @@
     "judul": "Dominus Iesus",
     "ket": "2000",
     "kelompok": "Ajaran Iman",
-    "ringkasan": "Keesaan penyelamatan dalam Yesus Kristus dan Gereja."
+    "ringkasan": "Keesaan penyelamatan dalam Yesus Kristus dan Gereja.",
+    "tautan": "https://www.imankatolik.or.id/kvii.php",
+    "label": "Pilih dokumennya di Iman Katolik"
    },
    {
     "judul": "Dignitas Personae",
@@ -591,7 +655,9 @@
     "judul": "Redemptionis Sacramentum",
     "ket": "2004",
     "kelompok": "Ibadat dan Sakramen",
-    "ringkasan": "Hal yang harus ditaati dan dihindari terkait Ekaristi."
+    "ringkasan": "Hal yang harus ditaati dan dihindari terkait Ekaristi.",
+    "tautan": "https://www.imankatolik.or.id/kvii.php",
+    "label": "Pilih dokumennya di Iman Katolik"
    },
    {
     "judul": "Humana Communitas",
@@ -683,7 +749,9 @@
     "judul": "Vitae Sanctorum"
    },
    {
-    "judul": "Biografi Santo-Santa"
+    "judul": "Biografi Santo-Santa",
+    "tautan": "https://www.imankatolik.or.id/Santo%20Santa/ok.html",
+    "label": "Buka di Iman Katolik"
    }
   ]
  },
