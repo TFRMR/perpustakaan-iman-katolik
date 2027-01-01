@@ -68,7 +68,8 @@
       isi.append(el('p', `${judul}, no. ${nomor}`, 'margin-bottom:0'), salin);
       if (d?.tautan) isi.append(tautan('Buka sumbernya ↗', d.tautan));
     };
-    sumber('Katekismus Gereja Katolik', t.kgk);
+    if (t.poin) isi.append(el('p', 'Pokok rujukan:', 'margin-bottom:0'), ...t.poin.map(x => el('p', '• ' + x, 'margin:.3rem 0')));
+    if (t.kgk) sumber('Katekismus Gereja Katolik', t.kgk);
     if (t.kanon) sumber('Kitab Hukum Kanonik', t.kanon);
     if (t.dokumen) {
       isi.append(el('p', 'Dokumen terkait:', 'margin-bottom:0'));

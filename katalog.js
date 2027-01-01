@@ -59,6 +59,17 @@
     const nama = el('span', dok.judul);
     if (dok.ket) nama.append(el('small', dok.ket));
     if (dok.ringkasan) nama.append(el('small', dok.ringkasan));
+    if (dok.pokok) {   // ringkasan lokal, bisa dibaca offline
+      const det = el('details');
+      det.append(el('summary', 'Pokok isi'), ...dok.pokok.map(x => el('small', '• ' + x)));
+      nama.append(det);
+    }
+    if (dok.pengantar) {
+      const w = el('a', 'Pengantar di Wikipedia (bukan sumber resmi)');
+      w.href = dok.pengantar; w.target = '_blank'; w.rel = 'noopener';
+      w.style.cssText = 'display:block;font-size:.75rem;opacity:.75';
+      nama.append(w);
+    }
     div.append(nama);
         if (dok.judul === 'Alkitab Katolik') {
       const b = el('button', 'Ada di tab Kitab Suci', 'kecil');

@@ -10,15 +10,73 @@
   ]
  },
  {
+  "kategori": "Terbaru: teknologi dan martabat manusia",
+  "isi": [
+   {
+    "judul": "Dignitas Infinita",
+    "ringkasan": "Deklarasi (2024): martabat tiap manusia tidak terhapus oleh keadaan apa pun.",
+    "tautan": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_en.html",
+    "label": "Baca di Vatican.va (Inggris)",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Dignitas%20Infinita"
+   },
+   {
+    "judul": "Antiqua et Nova",
+    "ringkasan": "Catatan Vatikan (2025) tentang hubungan kecerdasan buatan dan kecerdasan manusia.",
+    "tautan": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20250128_antiqua-et-nova_en.html",
+    "label": "Baca di Vatican.va (Inggris)",
+    "pokok": [
+     "AI adalah hasil karya manusia yang bisa diarahkan untuk kebaikan atau keburukan.",
+     "AI dipakai untuk melengkapi kecerdasan manusia, bukan menggantikan kekayaannya (no. 112).",
+     "Waspada konten palsu dan manipulasi informasi (no. 85–87).",
+     "Senjata yang membunuh tanpa keputusan manusia sangat memprihatinkan secara etis (no. 100)."
+    ],
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Antiqua%20et%20Nova"
+   }
+  ]
+ },
+ {
   "kategori": "2. Konsili Ekumenis",
   "isi": [
+   {
+    "judul": "Nostra Aetate",
+    "kelompok": "Dokumen Vatikan II",
+    "ringkasan": "Sikap Gereja terhadap agama-agama bukan Kristen.",
+    "tautan": "https://keuskupansurabaya.org/media/document/Seri-Dokumen-Gerejawi-DIGNITATIS-HUMANAE-NOSTRA-AETATE.pdf",
+    "label": "PDF Indonesia (Keuskupan Surabaya)",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Nostra%20Aetate"
+   },
+   {
+    "judul": "Ad Gentes",
+    "kelompok": "Dokumen Vatikan II",
+    "ringkasan": "Kegiatan misioner Gereja dan penghargaan pada budaya setempat.",
+    "tautan": "https://www.dokpenkwi.org/wp-content/uploads/2020/02/Seri-Dokumen-Gerejawi-No-13-AD-GENTES.pdf",
+    "label": "PDF Indonesia (Dokpen KWI)",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Ad%20Gentes"
+   },
+   {
+    "judul": "Dignitatis Humanae",
+    "kelompok": "Dokumen Vatikan II",
+    "ringkasan": "Kebebasan beragama.",
+    "tautan": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html",
+    "label": "Baca di Vatican.va (Inggris)",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Dignitatis%20Humanae"
+   },
+   {
+    "judul": "Gaudium et Spes",
+    "kelompok": "Dokumen Vatikan II",
+    "ringkasan": "Gereja di dunia modern, termasuk hubungan iman dan budaya.",
+    "tautan": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_en.html",
+    "label": "Baca di Vatican.va (Inggris)",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Gaudium%20et%20Spes"
+   },
    {
     "judul": "Nicea I",
     "ket": "325",
     "kelompok": "21 konsili",
     "ringkasan": "Menegaskan keilahian Putra melawan Arianisme dan merumuskan syahadat awal.",
     "tautan": "https://www.imankatolik.or.id/nicea1.html",
-    "label": "Baca di Iman Katolik"
+    "label": "Baca di Iman Katolik",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Konsili%20Nicea%20I"
    },
    {
     "judul": "Konstantinopel I",
@@ -26,7 +84,8 @@
     "kelompok": "21 konsili",
     "ringkasan": "Menegaskan keilahian Roh Kudus dan melengkapi syahadat.",
     "tautan": "https://www.imankatolik.or.id/Const1.html",
-    "label": "Baca di Iman Katolik"
+    "label": "Baca di Iman Katolik",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Konsili%20Konstantinopel%20I"
    },
    {
     "judul": "Efesus",
@@ -34,7 +93,8 @@
     "kelompok": "21 konsili",
     "ringkasan": "Mengakui Maria sebagai Bunda Allah (Theotokos).",
     "tautan": "https://www.imankatolik.or.id/efe.html",
-    "label": "Baca di Iman Katolik"
+    "label": "Baca di Iman Katolik",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Konsili%20Efesus"
    },
    {
     "judul": "Khalsedon",
@@ -42,7 +102,8 @@
     "kelompok": "21 konsili",
     "ringkasan": "Kristus satu pribadi dalam dua kodrat, ilahi dan manusiawi.",
     "tautan": "https://www.imankatolik.or.id/chal.html",
-    "label": "Baca di Iman Katolik"
+    "label": "Baca di Iman Katolik",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Konsili%20Khalsedon"
    },
    {
     "judul": "Konstantinopel II",
@@ -50,7 +111,8 @@
     "kelompok": "21 konsili",
     "ringkasan": "Meneguhkan ajaran kristologi dan menolak Tiga Bab.",
     "tautan": "https://www.imankatolik.or.id/Const2.html",
-    "label": "Baca di Iman Katolik"
+    "label": "Baca di Iman Katolik",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Konsili%20Konstantinopel%20II"
    },
    {
     "judul": "Konstantinopel III",
@@ -58,7 +120,8 @@
     "kelompok": "21 konsili",
     "ringkasan": "Kristus memiliki dua kehendak, ilahi dan manusiawi.",
     "tautan": "https://www.imankatolik.or.id/Const3.html",
-    "label": "Baca di Iman Katolik"
+    "label": "Baca di Iman Katolik",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Konsili%20Konstantinopel%20III"
    },
    {
     "judul": "Nicea II",
@@ -66,7 +129,8 @@
     "kelompok": "21 konsili",
     "ringkasan": "Membela penghormatan terhadap ikon dan gambar suci.",
     "tautan": "https://www.imankatolik.or.id/nicea2.html",
-    "label": "Baca di Iman Katolik"
+    "label": "Baca di Iman Katolik",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Konsili%20Nicea%20II"
    },
    {
     "judul": "Konstantinopel IV",
@@ -74,7 +138,8 @@
     "kelompok": "21 konsili",
     "ringkasan": "Menangani perkara Patriark Photius.",
     "tautan": "https://www.imankatolik.or.id/Const4.html",
-    "label": "Baca di Iman Katolik"
+    "label": "Baca di Iman Katolik",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Konsili%20Konstantinopel%20IV"
    },
    {
     "judul": "Lateran I",
@@ -82,7 +147,8 @@
     "kelompok": "21 konsili",
     "ringkasan": "Meneguhkan penyelesaian sengketa pelantikan uskup.",
     "tautan": "https://www.imankatolik.or.id/lat1.html",
-    "label": "Baca di Iman Katolik"
+    "label": "Baca di Iman Katolik",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Konsili%20Lateran%20I"
    },
    {
     "judul": "Lateran II",
@@ -90,7 +156,8 @@
     "kelompok": "21 konsili",
     "ringkasan": "Pembaruan disiplin klerus dan mengakhiri perpecahan kepausan.",
     "tautan": "https://www.imankatolik.or.id/lat2.html",
-    "label": "Baca di Iman Katolik"
+    "label": "Baca di Iman Katolik",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Konsili%20Lateran%20II"
    },
    {
     "judul": "Lateran III",
@@ -98,7 +165,8 @@
     "kelompok": "21 konsili",
     "ringkasan": "Mengatur pemilihan Paus dengan dua pertiga suara kardinal.",
     "tautan": "https://www.imankatolik.or.id/lat3.html",
-    "label": "Baca di Iman Katolik"
+    "label": "Baca di Iman Katolik",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Konsili%20Lateran%20III"
    },
    {
     "judul": "Lateran IV",
@@ -106,7 +174,8 @@
     "kelompok": "21 konsili",
     "ringkasan": "Memakai istilah transubstansiasi serta mewajibkan pengakuan dosa dan komuni tahunan.",
     "tautan": "https://www.imankatolik.or.id/lat4.html",
-    "label": "Baca di Iman Katolik"
+    "label": "Baca di Iman Katolik",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Konsili%20Lateran%20IV"
    },
    {
     "judul": "Lyon I",
@@ -114,7 +183,8 @@
     "kelompok": "21 konsili",
     "ringkasan": "Membahas perselisihan dengan Kaisar Frederik II.",
     "tautan": "https://www.imankatolik.or.id/lyon1.html",
-    "label": "Baca di Iman Katolik"
+    "label": "Baca di Iman Katolik",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Konsili%20Lyon%20I"
    },
    {
     "judul": "Lyon II",
@@ -122,7 +192,8 @@
     "kelompok": "21 konsili",
     "ringkasan": "Upaya persatuan dengan Gereja Timur dan aturan konklaf.",
     "tautan": "https://www.imankatolik.or.id/lyon2.html",
-    "label": "Baca di Iman Katolik"
+    "label": "Baca di Iman Katolik",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Konsili%20Lyon%20II"
    },
    {
     "judul": "Vienne",
@@ -130,7 +201,8 @@
     "kelompok": "21 konsili",
     "ringkasan": "Membubarkan Ordo Kenisah.",
     "tautan": "https://www.imankatolik.or.id/viane.html",
-    "label": "Baca di Iman Katolik"
+    "label": "Baca di Iman Katolik",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Konsili%20Vienne"
    },
    {
     "judul": "Konstanz",
@@ -138,7 +210,8 @@
     "kelompok": "21 konsili",
     "ringkasan": "Mengakhiri Skisma Barat.",
     "tautan": "https://www.imankatolik.or.id/Constance.html",
-    "label": "Baca di Iman Katolik"
+    "label": "Baca di Iman Katolik",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Konsili%20Konstanz"
    },
    {
     "judul": "Florence",
@@ -146,7 +219,8 @@
     "kelompok": "21 konsili",
     "ringkasan": "Upaya persatuan dengan Gereja-Gereja Timur.",
     "tautan": "https://www.imankatolik.or.id/florence.html",
-    "label": "Baca di Iman Katolik"
+    "label": "Baca di Iman Katolik",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Konsili%20Florence"
    },
    {
     "judul": "Lateran V",
@@ -154,7 +228,8 @@
     "kelompok": "21 konsili",
     "ringkasan": "Agenda pembaruan Gereja menjelang Reformasi.",
     "tautan": "https://www.imankatolik.or.id/lat5.html",
-    "label": "Baca di Iman Katolik"
+    "label": "Baca di Iman Katolik",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Konsili%20Lateran%20V"
    },
    {
     "judul": "Trente",
@@ -162,7 +237,8 @@
     "kelompok": "21 konsili",
     "ringkasan": "Menjawab Reformasi: pembenaran, sakramen, Kitab Suci dan Tradisi.",
     "tautan": "https://www.imankatolik.or.id/trent.html",
-    "label": "Baca di Iman Katolik"
+    "label": "Baca di Iman Katolik",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Konsili%20Trente"
    },
    {
     "judul": "Vatikan I",
@@ -170,15 +246,17 @@
     "kelompok": "21 konsili",
     "ringkasan": "Iman dan akal budi, serta infalibilitas Paus.",
     "tautan": "https://www.imankatolik.or.id/kv1.html",
-    "label": "Baca di Iman Katolik"
+    "label": "Baca di Iman Katolik",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Konsili%20Vatikan%20I"
    },
    {
     "judul": "Vatikan II",
     "ket": "1962–1965",
     "kelompok": "21 konsili",
     "ringkasan": "Pembaruan hidup Gereja dan hubungannya dengan dunia modern.",
-    "tautan": "https://www.imankatolik.or.id/kv2.html",
-    "label": "Baca di Iman Katolik"
+    "tautan": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/index.htm",
+    "label": "Dokumen lengkap di Vatican.va",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Konsili%20Vatikan%20II"
    },
    {
     "judul": "Dei Verbum",
@@ -186,7 +264,8 @@
     "kelompok": "Dokumen Vatikan II",
     "ringkasan": "Tentang wahyu ilahi, Kitab Suci, dan Tradisi.",
     "tautan": "https://www.imankatolik.or.id/kvii.php",
-    "label": "Pilih dokumennya di Iman Katolik"
+    "label": "Pilih dokumennya di Iman Katolik",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Dei%20Verbum"
    },
    {
     "judul": "Sacrosanctum Concilium",
@@ -194,7 +273,8 @@
     "kelompok": "Dokumen Vatikan II",
     "ringkasan": "Pembaruan liturgi dan partisipasi aktif umat.",
     "tautan": "https://www.imankatolik.or.id/kvii.php",
-    "label": "Pilih dokumennya di Iman Katolik"
+    "label": "Pilih dokumennya di Iman Katolik",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Sacrosanctum%20Concilium"
    }
   ]
  },
@@ -202,28 +282,46 @@
   "kategori": "3. Dokumen Paus",
   "isi": [
    {
+    "judul": "Redemptoris Missio",
+    "kelompok": "Ensiklik Paus Yohanes Paulus II",
+    "ringkasan": "Perutusan Gereja, termasuk inkulturasi.",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Redemptoris%20Missio"
+   },
+   {
+    "judul": "Evangelii Gaudium",
+    "kelompok": "Anjuran apostolik",
+    "ringkasan": "Sukacita Injil dan dimensi sosial pewartaan.",
+    "tautan": "https://www.vatican.va/content/francesco/en/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html",
+    "label": "Baca di Vatican.va (Inggris)",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Evangelii%20Gaudium"
+   },
+   {
     "judul": "Pastor Bonus",
     "ket": "1988, sudah digantikan Praedicate Evangelium",
     "kelompok": "Konstitusi apostolik",
-    "ringkasan": "Penataan Kuria Roma."
+    "ringkasan": "Penataan Kuria Roma.",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Pastor%20Bonus"
    },
    {
     "judul": "Praedicate Evangelium",
     "ket": "2022",
     "kelompok": "Konstitusi apostolik",
-    "ringkasan": "Penataan baru Kuria Roma demi pewartaan Injil."
+    "ringkasan": "Penataan baru Kuria Roma demi pewartaan Injil.",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Praedicate%20Evangelium"
    },
    {
     "judul": "Pascite Gregem Dei",
     "ket": "2021",
     "kelompok": "Konstitusi apostolik",
-    "ringkasan": "Pembaruan hukum pidana dalam Kitab Hukum Kanonik."
+    "ringkasan": "Pembaruan hukum pidana dalam Kitab Hukum Kanonik.",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Pascite%20Gregem%20Dei"
    },
    {
     "judul": "Ex Corde Ecclesiae",
     "ket": "1990",
     "kelompok": "Konstitusi apostolik",
-    "ringkasan": "Jati diri universitas Katolik."
+    "ringkasan": "Jati diri universitas Katolik.",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Ex%20Corde%20Ecclesiae"
    },
    {
     "judul": "Rerum Novarum",
@@ -231,7 +329,8 @@
     "kelompok": "Ensiklik Paus Leo XIII",
     "ringkasan": "Hak pekerja, milik pribadi, dan keadilan sosial.",
     "tautan": "https://www.imankatolik.or.id/ensiklik.html",
-    "label": "Daftar ensiklik di Iman Katolik"
+    "label": "Daftar ensiklik di Iman Katolik",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Rerum%20Novarum"
    },
    {
     "judul": "Mystici Corporis Christi",
@@ -239,7 +338,8 @@
     "kelompok": "Ensiklik Paus Pius XII",
     "ringkasan": "Gereja sebagai Tubuh Mistik Kristus.",
     "tautan": "https://www.imankatolik.or.id/ensiklik.html",
-    "label": "Daftar ensiklik di Iman Katolik"
+    "label": "Daftar ensiklik di Iman Katolik",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Mystici%20Corporis%20Christi"
    },
    {
     "judul": "Mediator Dei",
@@ -247,7 +347,8 @@
     "kelompok": "Ensiklik Paus Pius XII",
     "ringkasan": "Makna dan hakikat liturgi.",
     "tautan": "https://www.imankatolik.or.id/ensiklik.html",
-    "label": "Daftar ensiklik di Iman Katolik"
+    "label": "Daftar ensiklik di Iman Katolik",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Mediator%20Dei"
    },
    {
     "judul": "Mater et Magistra",
@@ -255,7 +356,8 @@
     "kelompok": "Ensiklik Paus Yohanes XXIII",
     "ringkasan": "Gereja dan kemajuan sosial, termasuk nasib petani.",
     "tautan": "https://www.imankatolik.or.id/ensiklik.html",
-    "label": "Daftar ensiklik di Iman Katolik"
+    "label": "Daftar ensiklik di Iman Katolik",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Mater%20et%20Magistra"
    },
    {
     "judul": "Pacem in Terris",
@@ -263,7 +365,8 @@
     "kelompok": "Ensiklik Paus Yohanes XXIII",
     "ringkasan": "Perdamaian berdasarkan kebenaran, keadilan, kasih, dan kebebasan.",
     "tautan": "https://www.imankatolik.or.id/ensiklik.html",
-    "label": "Daftar ensiklik di Iman Katolik"
+    "label": "Daftar ensiklik di Iman Katolik",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Pacem%20in%20Terris"
    },
    {
     "judul": "Mysterium Fidei",
@@ -271,7 +374,8 @@
     "kelompok": "Ensiklik Paus Paulus VI",
     "ringkasan": "Ajaran tentang Ekaristi dan kehadiran nyata Kristus.",
     "tautan": "https://www.imankatolik.or.id/ensiklik.html",
-    "label": "Daftar ensiklik di Iman Katolik"
+    "label": "Daftar ensiklik di Iman Katolik",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Mysterium%20Fidei"
    },
    {
     "judul": "Humanae Vitae",
@@ -279,7 +383,8 @@
     "kelompok": "Ensiklik Paus Paulus VI",
     "ringkasan": "Cinta suami istri dan penerusan kehidupan.",
     "tautan": "https://www.imankatolik.or.id/ensiklik.html",
-    "label": "Daftar ensiklik di Iman Katolik"
+    "label": "Daftar ensiklik di Iman Katolik",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Humanae%20Vitae"
    },
    {
     "judul": "Redemptor Hominis",
@@ -287,7 +392,8 @@
     "kelompok": "Ensiklik Paus Yohanes Paulus II",
     "ringkasan": "Kristus Penebus dan martabat manusia.",
     "tautan": "https://www.imankatolik.or.id/ensiklik.html",
-    "label": "Daftar ensiklik di Iman Katolik"
+    "label": "Daftar ensiklik di Iman Katolik",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Redemptor%20Hominis"
    },
    {
     "judul": "Veritatis Splendor",
@@ -295,7 +401,8 @@
     "kelompok": "Ensiklik Paus Yohanes Paulus II",
     "ringkasan": "Dasar ajaran moral: kebenaran dan kebebasan.",
     "tautan": "https://www.imankatolik.or.id/ensiklik.html",
-    "label": "Daftar ensiklik di Iman Katolik"
+    "label": "Daftar ensiklik di Iman Katolik",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Veritatis%20Splendor"
    },
    {
     "judul": "Evangelium Vitae",
@@ -303,7 +410,8 @@
     "kelompok": "Ensiklik Paus Yohanes Paulus II",
     "ringkasan": "Nilai dan keluhuran hidup manusia.",
     "tautan": "https://www.imankatolik.or.id/ensiklik.html",
-    "label": "Daftar ensiklik di Iman Katolik"
+    "label": "Daftar ensiklik di Iman Katolik",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Evangelium%20Vitae"
    },
    {
     "judul": "Fides et Ratio",
@@ -311,7 +419,8 @@
     "kelompok": "Ensiklik Paus Yohanes Paulus II",
     "ringkasan": "Hubungan iman dan akal budi.",
     "tautan": "https://www.imankatolik.or.id/ensiklik.html",
-    "label": "Daftar ensiklik di Iman Katolik"
+    "label": "Daftar ensiklik di Iman Katolik",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Fides%20et%20Ratio"
    },
    {
     "judul": "Deus Caritas Est",
@@ -319,7 +428,8 @@
     "kelompok": "Ensiklik Paus Benediktus XVI",
     "ringkasan": "Allah adalah kasih, dan pelayanan kasih Gereja.",
     "tautan": "https://www.imankatolik.or.id/ensiklik.html",
-    "label": "Daftar ensiklik di Iman Katolik"
+    "label": "Daftar ensiklik di Iman Katolik",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Deus%20Caritas%20Est"
    },
    {
     "judul": "Spe Salvi",
@@ -327,7 +437,8 @@
     "kelompok": "Ensiklik Paus Benediktus XVI",
     "ringkasan": "Harapan Kristiani.",
     "tautan": "https://www.imankatolik.or.id/ensiklik.html",
-    "label": "Daftar ensiklik di Iman Katolik"
+    "label": "Daftar ensiklik di Iman Katolik",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Spe%20Salvi"
    },
    {
     "judul": "Caritas in Veritate",
@@ -335,7 +446,8 @@
     "kelompok": "Ensiklik Paus Benediktus XVI",
     "ringkasan": "Pembangunan manusia seutuhnya dalam kasih dan kebenaran.",
     "tautan": "https://www.imankatolik.or.id/ensiklik.html",
-    "label": "Daftar ensiklik di Iman Katolik"
+    "label": "Daftar ensiklik di Iman Katolik",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Caritas%20in%20Veritate"
    },
    {
     "judul": "Lumen Fidei",
@@ -343,69 +455,93 @@
     "kelompok": "Ensiklik Paus Fransiskus",
     "ringkasan": "Terang iman.",
     "tautan": "https://www.vatican.va/content/francesco/en/encyclicals/documents/papa-francesco_20130629_enciclica-lumen-fidei.html",
-    "label": "Baca di Vatican.va (Inggris)"
+    "label": "Baca di Vatican.va (Inggris)",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Lumen%20Fidei"
    },
    {
     "judul": "Laudato Si’",
     "ket": "2015",
     "kelompok": "Ensiklik Paus Fransiskus",
-    "ringkasan": "Kepedulian terhadap bumi, rumah kita bersama."
+    "ringkasan": "Merawat bumi, rumah kita bersama.",
+    "tautan": "https://www.vatican.va/content/francesco/en/encyclicals/documents/papa-francesco_20150524_enciclica-laudato-si.html",
+    "label": "Baca di Vatican.va (Inggris)",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Laudato%20Si%E2%80%99"
    },
    {
     "judul": "Fratelli Tutti",
     "ket": "2020",
     "kelompok": "Ensiklik Paus Fransiskus",
-    "ringkasan": "Persaudaraan dan persahabatan sosial."
+    "ringkasan": "Persaudaraan dan persahabatan sosial.",
+    "tautan": "https://www.vatican.va/content/francesco/en/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html",
+    "label": "Baca di Vatican.va (Inggris)",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Fratelli%20Tutti"
    },
    {
     "judul": "Dilexit Nos",
     "ket": "2024",
     "kelompok": "Ensiklik Paus Fransiskus",
-    "ringkasan": "Kasih dalam Hati Kudus Yesus."
+    "ringkasan": "Kasih dalam Hati Kudus Yesus.",
+    "tautan": "https://www.vatican.va/content/francesco/en/encyclicals/documents/20241024-enciclica-dilexit-nos.html",
+    "label": "Baca di Vatican.va (Inggris)",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Dilexit%20Nos"
    },
    {
     "judul": "Magnifica Humanitas",
     "ket": "2026",
     "kelompok": "Ensiklik Paus Leo XIV",
-    "ringkasan": "Menjaga martabat manusia di zaman kecerdasan buatan.",
-    "tautan": "https://www.vatican.va/content/leo-xiv/en/encyclicals.html",
-    "label": "Baca di Vatican.va"
+    "ringkasan": "Ensiklik Leo XIV (15 Mei 2026): menjaga pribadi manusia di zaman kecerdasan buatan.",
+    "tautan": "https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html",
+    "label": "Baca di Vatican.va (Inggris)",
+    "pokok": [
+     "Teknologi bukan musuh, tetapi tidak pernah netral: ia membawa watak pembuat dan pemakainya (no. 9).",
+     "Di zaman AI, kewajiban mendesak kita adalah tetap sungguh manusiawi (no. 15).",
+     "Data, algoritma, dan platform juga untuk kebaikan bersama, bukan dikuasai segelintir pihak (no. 67–72).",
+     "AI meniru sebagian fungsi akal, tetapi tidak punya pengalaman atau hati nurani moral (sekitar no. 99).",
+     "Pemakaian AI yang menyentuh hidup orang bukan sekadar urusan teknis (no. 102)."
+    ],
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Magnifica%20Humanitas"
    },
    {
     "judul": "Evangelii Nuntiandi",
     "ket": "1975",
     "kelompok": "Anjuran apostolik",
-    "ringkasan": "Pewartaan Injil di dunia modern."
+    "ringkasan": "Pewartaan Injil di dunia modern.",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Evangelii%20Nuntiandi"
    },
    {
     "judul": "Familiaris Consortio",
     "ket": "1981",
     "kelompok": "Anjuran apostolik",
-    "ringkasan": "Peran keluarga Kristiani."
+    "ringkasan": "Peran keluarga Kristiani.",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Familiaris%20Consortio"
    },
    {
     "judul": "Christifideles Laici",
     "ket": "1988",
     "kelompok": "Anjuran apostolik",
-    "ringkasan": "Panggilan dan perutusan kaum awam."
+    "ringkasan": "Panggilan dan perutusan kaum awam.",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Christifideles%20Laici"
    },
    {
     "judul": "Amoris Laetitia",
     "ket": "2016",
     "kelompok": "Anjuran apostolik",
-    "ringkasan": "Cinta dalam keluarga dan pendampingan pastoral."
+    "ringkasan": "Cinta dalam keluarga dan pendampingan pastoral.",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Amoris%20Laetitia"
    },
    {
     "judul": "Gaudete et Exsultate",
     "ket": "2018",
     "kelompok": "Anjuran apostolik",
-    "ringkasan": "Panggilan menuju kekudusan sehari-hari."
+    "ringkasan": "Panggilan menuju kekudusan sehari-hari.",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Gaudete%20et%20Exsultate"
    },
    {
     "judul": "Querida Amazonia",
     "ket": "2020",
     "kelompok": "Anjuran apostolik",
-    "ringkasan": "Impian sosial, budaya, ekologis, dan gerejawi bagi Amazonia."
+    "ringkasan": "Impian sosial, budaya, ekologis, dan gerejawi bagi Amazonia.",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Querida%20Amazonia"
    },
    {
     "judul": "Dilexi Te",
@@ -413,25 +549,29 @@
     "kelompok": "Anjuran apostolik",
     "ringkasan": "Kasih kepada kaum miskin.",
     "tautan": "https://www.humandevelopment.va/en/news/2025/dilexi_te_esortazione_apostolica_di_papa_leone_xiv_sull_amore_verso_i_poveri.html",
-    "label": "Sumber resmi Vatikan"
+    "label": "Sumber resmi Vatikan",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Dilexi%20Te"
    },
    {
     "judul": "Summorum Pontificum",
     "ket": "2007, sebagian besar dicabut oleh Traditionis Custodes",
     "kelompok": "Motu proprio",
-    "ringkasan": "Penggunaan liturgi Romawi sebelum pembaruan 1970."
+    "ringkasan": "Penggunaan liturgi Romawi sebelum pembaruan 1970.",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Summorum%20Pontificum"
    },
    {
     "judul": "Spiritus Domini",
     "ket": "2021",
     "kelompok": "Motu proprio",
-    "ringkasan": "Membuka pelayanan lektor dan akolit bagi perempuan."
+    "ringkasan": "Membuka pelayanan lektor dan akolit bagi perempuan.",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Spiritus%20Domini"
    },
    {
     "judul": "Traditionis Custodes",
     "ket": "2021",
     "kelompok": "Motu proprio",
-    "ringkasan": "Membatasi penggunaan liturgi Romawi lama."
+    "ringkasan": "Membatasi penggunaan liturgi Romawi lama.",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Traditionis%20Custodes"
    }
   ]
  },
@@ -442,28 +582,34 @@
     "judul": "Katekismus Gereja Katolik",
     "ringkasan": "Rangkuman resmi iman dan moral Katolik.",
     "tautan": "https://www.imankatolik.or.id/katekismus.php",
-    "label": "Cari di Iman Katolik"
+    "label": "Cari di Iman Katolik",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Katekismus%20Gereja%20Katolik"
    },
    {
     "judul": "Kompendium KGK",
     "ringkasan": "Ringkasan Katekismus dalam bentuk tanya jawab.",
     "tautan": "https://press.vatican.va/archive/ccc/index.htm",
-    "label": "Pilih bahasa Indonesia"
+    "label": "Pilih bahasa Indonesia",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Kompendium%20KGK"
    },
    {
     "judul": "Katekismus Romawi (Tridentin)",
-    "ringkasan": "Katekismus untuk para pastor sesudah Konsili Trente."
+    "ringkasan": "Katekismus untuk para pastor sesudah Konsili Trente.",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Katekismus%20Romawi%20%28Tridentin%29"
    },
    {
     "judul": "Youcat",
-    "ringkasan": "Katekismus untuk orang muda."
+    "ringkasan": "Katekismus untuk orang muda.",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Youcat"
    },
    {
     "judul": "Docat",
-    "ringkasan": "Ajaran sosial Gereja untuk orang muda."
+    "ringkasan": "Ajaran sosial Gereja untuk orang muda.",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Docat"
    },
    {
-    "judul": "Katekismus daerah (KWI dan lainnya)"
+    "judul": "Katekismus daerah (KWI dan lainnya)",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Katekismus%20daerah%20%28KWI%20dan%20lainnya%29"
    }
   ]
  },
@@ -474,43 +620,52 @@
     "judul": "Syahadat Para Rasul",
     "ringkasan": "Pengakuan iman singkat yang diwariskan dari para rasul.",
     "tautan": "https://www.imankatolik.or.id/credopararasul.html",
-    "label": "Baca di Iman Katolik"
+    "label": "Baca di Iman Katolik",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Syahadat%20Para%20Rasul"
    },
    {
     "judul": "Syahadat Nicea-Konstantinopel",
     "ringkasan": "Pengakuan iman yang didoakan dalam Misa.",
     "tautan": "https://www.imankatolik.or.id/credotrente.html",
-    "label": "Baca di Iman Katolik"
+    "label": "Baca di Iman Katolik",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Syahadat%20Nicea-Konstantinopel"
    },
    {
     "judul": "Syahadat Athanasius",
     "ringkasan": "Pengakuan iman tentang Tritunggal dan Inkarnasi.",
     "tautan": "https://www.imankatolik.or.id/credotathanasius.html",
-    "label": "Baca di Iman Katolik"
+    "label": "Baca di Iman Katolik",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Syahadat%20Athanasius"
    },
    {
     "judul": "Maria Dikandung Tanpa Noda",
     "ringkasan": "Dogma tahun 1854: Maria bebas dari dosa asal sejak dikandung.",
     "tautan": "https://www.imankatolik.or.id/maria-dikandung-tanpa-noda.html",
-    "label": "Baca di Iman Katolik"
+    "label": "Baca di Iman Katolik",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Maria%20Dikandung%20Tanpa%20Noda"
    },
    {
     "judul": "Maria Diangkat ke Surga",
     "ringkasan": "Dogma tahun 1950: Maria diangkat jiwa dan raga ke surga.",
     "tautan": "https://www.imankatolik.or.id/maria-diangkat-kesurga.html",
-    "label": "Baca di Iman Katolik"
+    "label": "Baca di Iman Katolik",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Maria%20Diangkat%20ke%20Surga"
    },
    {
-    "judul": "Dogma Kristologi"
+    "judul": "Dogma Kristologi",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Dogma%20Kristologi"
    },
    {
-    "judul": "Dogma Ekaristi"
+    "judul": "Dogma Ekaristi",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Dogma%20Ekaristi"
    },
    {
-    "judul": "Ajaran Ex Cathedra"
+    "judul": "Ajaran Ex Cathedra",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Ajaran%20Ex%20Cathedra"
    },
    {
-    "judul": "Daftar dogma menurut Ludwig Ott"
+    "judul": "Daftar dogma menurut Ludwig Ott",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Daftar%20dogma%20menurut%20Ludwig%20Ott"
    }
   ]
  },
@@ -519,39 +674,48 @@
   "isi": [
    {
     "judul": "Missale Romanum",
-    "ringkasan": "Buku doa dan tata perayaan Misa."
+    "ringkasan": "Buku doa dan tata perayaan Misa.",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Missale%20Romanum"
    },
    {
     "judul": "Liturgia Horarum (Brevir)",
-    "ringkasan": "Ibadat harian Gereja."
+    "ringkasan": "Ibadat harian Gereja.",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Liturgia%20Horarum%20%28Brevir%29"
    },
    {
     "judul": "Kalender Liturgi",
     "tautan": "https://www.imankatolik.or.id/kalenderliturgi.html",
-    "label": "Buka di Iman Katolik"
+    "label": "Buka di Iman Katolik",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Kalender%20Liturgi"
    },
    {
-    "judul": "Tata Cara Baptis"
+    "judul": "Tata Cara Baptis",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Tata%20Cara%20Baptis"
    },
    {
     "judul": "Tata Cara Perkawinan",
     "tautan": "https://www.imankatolik.or.id/tatacara-perkawinan-katolik.html",
-    "label": "Baca di Iman Katolik"
+    "label": "Baca di Iman Katolik",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Tata%20Cara%20Perkawinan"
    },
    {
-    "judul": "Tata Cara Tahbisan"
+    "judul": "Tata Cara Tahbisan",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Tata%20Cara%20Tahbisan"
    },
    {
-    "judul": "Tata Cara Pemakaman"
+    "judul": "Tata Cara Pemakaman",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Tata%20Cara%20Pemakaman"
    },
    {
     "judul": "Pedoman Umum Misale Romawi",
     "ringkasan": "Petunjuk tata cara merayakan Misa.",
     "tautan": "https://www.imankatolik.or.id/kvii.php",
-    "label": "Pilih dokumennya di Iman Katolik"
+    "label": "Pilih dokumennya di Iman Katolik",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Pedoman%20Umum%20Misale%20Romawi"
    },
    {
-    "judul": "Caeremoniale Episcoporum"
+    "judul": "Caeremoniale Episcoporum",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Caeremoniale%20Episcoporum"
    }
   ]
  },
@@ -563,22 +727,27 @@
     "ket": "1983",
     "ringkasan": "Hukum Gereja Latin.",
     "tautan": "https://www.imankatolik.or.id/khk.php",
-    "label": "Cari di Iman Katolik"
+    "label": "Cari di Iman Katolik",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Kitab%20Hukum%20Kanonik"
    },
    {
     "judul": "Kanon Gereja-Gereja Timur (CCEO)",
     "ket": "1990",
-    "ringkasan": "Hukum Gereja-Gereja Katolik Timur."
+    "ringkasan": "Hukum Gereja-Gereja Katolik Timur.",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Kanon%20Gereja-Gereja%20Timur%20%28CCEO%29"
    },
    {
     "judul": "Kitab Hukum Kanonik lama",
-    "ket": "1917, referensi sejarah"
+    "ket": "1917, referensi sejarah",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Kitab%20Hukum%20Kanonik%20lama"
    },
    {
-    "judul": "Pedoman pastoral para uskup"
+    "judul": "Pedoman pastoral para uskup",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Pedoman%20pastoral%20para%20uskup"
    },
    {
-    "judul": "Instruksi Dikasteri"
+    "judul": "Instruksi Dikasteri",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Instruksi%20Dikasteri"
    }
   ]
  },
@@ -589,36 +758,42 @@
     "judul": "Kompendium Ajaran Sosial Gereja",
     "ringkasan": "Rangkuman ajaran sosial Gereja.",
     "tautan": "https://www.vatican.va/roman_curia/pontifical_councils/justpeace/documents/rc_pc_justpeace_doc_20060526_compendio-dott-soc_en.html",
-    "label": "Baca di Vatican.va (Inggris)"
+    "label": "Baca di Vatican.va (Inggris)",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Kompendium%20Ajaran%20Sosial%20Gereja"
    },
    {
     "judul": "Rerum Novarum",
     "ket": "1891",
     "ringkasan": "Hak pekerja, milik pribadi, dan keadilan sosial.",
     "tautan": "https://www.imankatolik.or.id/ensiklik.html",
-    "label": "Daftar ensiklik di Iman Katolik"
+    "label": "Daftar ensiklik di Iman Katolik",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Rerum%20Novarum"
    },
    {
     "judul": "Mater et Magistra",
     "ket": "1961",
     "ringkasan": "Gereja dan kemajuan sosial, termasuk nasib petani.",
     "tautan": "https://www.imankatolik.or.id/ensiklik.html",
-    "label": "Daftar ensiklik di Iman Katolik"
+    "label": "Daftar ensiklik di Iman Katolik",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Mater%20et%20Magistra"
    },
    {
     "judul": "Populorum Progressio",
     "ket": "1967",
-    "ringkasan": "Pembangunan bangsa-bangsa."
+    "ringkasan": "Pembangunan bangsa-bangsa.",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Populorum%20Progressio"
    },
    {
     "judul": "Laborem Exercens",
     "ket": "1981",
-    "ringkasan": "Martabat kerja manusia."
+    "ringkasan": "Martabat kerja manusia.",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Laborem%20Exercens"
    },
    {
     "judul": "Centesimus Annus",
     "ket": "1991",
-    "ringkasan": "Seratus tahun Rerum Novarum: ekonomi dan kebebasan."
+    "ringkasan": "Seratus tahun Rerum Novarum: ekonomi dan kebebasan.",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Centesimus%20Annus"
    }
   ]
  },
@@ -629,7 +804,8 @@
     "judul": "Donum Vitae",
     "ket": "1987",
     "kelompok": "Ajaran Iman",
-    "ringkasan": "Penghormatan hidup manusia dan teknik reproduksi."
+    "ringkasan": "Penghormatan hidup manusia dan teknik reproduksi.",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Donum%20Vitae"
    },
    {
     "judul": "Dominus Iesus",
@@ -637,19 +813,22 @@
     "kelompok": "Ajaran Iman",
     "ringkasan": "Keesaan penyelamatan dalam Yesus Kristus dan Gereja.",
     "tautan": "https://www.imankatolik.or.id/kvii.php",
-    "label": "Pilih dokumennya di Iman Katolik"
+    "label": "Pilih dokumennya di Iman Katolik",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Dominus%20Iesus"
    },
    {
     "judul": "Dignitas Personae",
     "ket": "2008",
     "kelompok": "Ajaran Iman",
-    "ringkasan": "Persoalan bioetika."
+    "ringkasan": "Persoalan bioetika.",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Dignitas%20Personae"
    },
    {
     "judul": "Inaestimabile Donum",
     "ket": "1980",
     "kelompok": "Ibadat dan Sakramen",
-    "ringkasan": "Norma ibadat Ekaristi."
+    "ringkasan": "Norma ibadat Ekaristi.",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Inaestimabile%20Donum"
    },
    {
     "judul": "Redemptionis Sacramentum",
@@ -657,25 +836,30 @@
     "kelompok": "Ibadat dan Sakramen",
     "ringkasan": "Hal yang harus ditaati dan dihindari terkait Ekaristi.",
     "tautan": "https://www.imankatolik.or.id/kvii.php",
-    "label": "Pilih dokumennya di Iman Katolik"
+    "label": "Pilih dokumennya di Iman Katolik",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Redemptionis%20Sacramentum"
    },
    {
     "judul": "Humana Communitas",
     "ket": "Surat Paus Fransiskus kepada Akademi Kepausan untuk Kehidupan, 2019",
     "kelompok": "Lainnya",
-    "ringkasan": "Tentang komunitas manusia dan etika kehidupan."
+    "ringkasan": "Tentang komunitas manusia dan etika kehidupan.",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Humana%20Communitas"
    },
    {
     "judul": "Dokumen Evangelisasi",
-    "kelompok": "Lainnya"
+    "kelompok": "Lainnya",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Dokumen%20Evangelisasi"
    },
    {
     "judul": "Dokumen Klerus",
-    "kelompok": "Lainnya"
+    "kelompok": "Lainnya",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Dokumen%20Klerus"
    },
    {
     "judul": "Dokumen Awam dan Keluarga",
-    "kelompok": "Lainnya"
+    "kelompok": "Lainnya",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Dokumen%20Awam%20dan%20Keluarga"
    }
   ]
  },
@@ -685,37 +869,44 @@
    {
     "judul": "Mengikuti Jejak Kristus",
     "ket": "Imitatio Christi",
-    "ringkasan": "Bacaan rohani klasik tentang hidup batin."
+    "ringkasan": "Bacaan rohani klasik tentang hidup batin.",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Mengikuti%20Jejak%20Kristus"
    },
    {
     "judul": "Pengakuan-Pengakuan",
     "ket": "St. Agustinus",
-    "ringkasan": "Riwayat pertobatan dalam bentuk doa."
+    "ringkasan": "Riwayat pertobatan dalam bentuk doa.",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Pengakuan-Pengakuan"
    },
    {
     "judul": "Summa Theologiae",
     "ket": "St. Thomas Aquinas",
-    "ringkasan": "Uraian teologi yang sistematis."
+    "ringkasan": "Uraian teologi yang sistematis.",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Summa%20Theologiae"
    },
    {
     "judul": "Malam Gelap Jiwa",
     "ket": "St. Yohanes dari Salib",
-    "ringkasan": "Pemurnian jiwa menuju persatuan dengan Allah."
+    "ringkasan": "Pemurnian jiwa menuju persatuan dengan Allah.",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Malam%20Gelap%20Jiwa"
    },
    {
     "judul": "Puri Batin",
     "ket": "St. Teresa Avila",
-    "ringkasan": "Tahap-tahap doa menuju persatuan dengan Allah."
+    "ringkasan": "Tahap-tahap doa menuju persatuan dengan Allah.",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Puri%20Batin"
    },
    {
     "judul": "Filotea",
     "ket": "St. Fransiskus de Sales",
-    "ringkasan": "Panduan hidup saleh bagi orang awam."
+    "ringkasan": "Panduan hidup saleh bagi orang awam.",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Filotea"
    },
    {
     "judul": "Buku Harian",
     "ket": "St. Faustina",
-    "ringkasan": "Catatan rohani tentang Kerahiman Ilahi."
+    "ringkasan": "Catatan rohani tentang Kerahiman Ilahi.",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Buku%20Harian"
    }
   ]
  },
@@ -724,17 +915,21 @@
   "isi": [
    {
     "judul": "Youcat",
-    "ringkasan": "Katekismus untuk orang muda."
+    "ringkasan": "Katekismus untuk orang muda.",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Youcat"
    },
    {
     "judul": "Docat",
-    "ringkasan": "Ajaran sosial Gereja untuk orang muda."
+    "ringkasan": "Ajaran sosial Gereja untuk orang muda.",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Docat"
    },
    {
-    "judul": "Youcat Bible"
+    "judul": "Youcat Bible",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Youcat%20Bible"
    },
    {
-    "judul": "Youcat for Kids"
+    "judul": "Youcat for Kids",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Youcat%20for%20Kids"
    }
   ]
  },
@@ -743,15 +938,18 @@
   "isi": [
    {
     "judul": "Martyrologium Romanum",
-    "ringkasan": "Daftar resmi para kudus menurut hari peringatan."
+    "ringkasan": "Daftar resmi para kudus menurut hari peringatan.",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Martyrologium%20Romanum"
    },
    {
-    "judul": "Vitae Sanctorum"
+    "judul": "Vitae Sanctorum",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Vitae%20Sanctorum"
    },
    {
     "judul": "Biografi Santo-Santa",
     "tautan": "https://www.imankatolik.or.id/Santo%20Santa/ok.html",
-    "label": "Buka di Iman Katolik"
+    "label": "Buka di Iman Katolik",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Biografi%20Santo-Santa"
    }
   ]
  },
@@ -759,31 +957,38 @@
   "kategori": "13. Lainnya",
   "isi": [
    {
-    "judul": "Ritus Eksorsisme resmi"
+    "judul": "Ritus Eksorsisme resmi",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=Ritus%20Eksorsisme%20resmi"
    },
    {
     "judul": "St. Ignatius dari Antiokhia",
-    "kelompok": "Bapa Gereja"
+    "kelompok": "Bapa Gereja",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=St.%20Ignatius%20dari%20Antiokhia"
    },
    {
     "judul": "St. Ireneus",
-    "kelompok": "Bapa Gereja"
+    "kelompok": "Bapa Gereja",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=St.%20Ireneus"
    },
    {
     "judul": "St. Athanasius",
-    "kelompok": "Bapa Gereja"
+    "kelompok": "Bapa Gereja",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=St.%20Athanasius"
    },
    {
     "judul": "St. Leo Agung",
-    "kelompok": "Bapa Gereja"
+    "kelompok": "Bapa Gereja",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=St.%20Leo%20Agung"
    },
    {
     "judul": "St. Gregorius",
-    "kelompok": "Bapa Gereja"
+    "kelompok": "Bapa Gereja",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=St.%20Gregorius"
    },
    {
     "judul": "St. Agustinus",
-    "kelompok": "Bapa Gereja"
+    "kelompok": "Bapa Gereja",
+    "pengantar": "https://id.wikipedia.org/w/index.php?title=Istimewa:Pencarian&search=St.%20Agustinus"
    }
   ]
  }
