@@ -65,7 +65,7 @@
       nama.append(det);
     }
     if (dok.pengantar) {
-      const w = el('a', 'Pengantar di Wikipedia (bukan sumber resmi)');
+      const w = el('a', `Wikipedia${dok.pengantar.includes('//en.') ? ' Inggris' : ''} (bukan sumber resmi)`);
       w.href = dok.pengantar; w.target = '_blank'; w.rel = 'noopener';
       w.style.cssText = 'display:block;font-size:.75rem;opacity:.75';
       nama.append(w);
