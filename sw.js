@@ -1,5 +1,5 @@
-const CACHE = 'pik-v44';
-const INTI = ['./', 'index.html', 'style.css', 'app.js', 'katalog.js', 'cari.js', 'harian.js', 'jurnal.js', 'alamat.js', 'petunjuk.js', 'tombol.js', 'indeks.js', 'data/indeks.json', 'radio.js', 'app-mode.js', 'manifest.json', 'ikon-192.png', 'ikon-512.png', 'komunitas.js', 'config.js', 'fokus.js', 'tata.js',
+const CACHE = 'pik-v45';
+const INTI = ['./', 'index.html', 'style.css', 'app.js', 'katalog.js', 'cari.js', 'harian.js', 'jurnal.js', 'ayat.js', 'alamat.js', 'petunjuk.js', 'tombol.js', 'indeks.js', 'data/indeks.json', 'radio.js', 'app-mode.js', 'manifest.json', 'ikon-192.png', 'ikon-512.png', 'komunitas.js', 'config.js', 'fokus.js', 'tata.js',
   'data/dokumen.json', 'data/kamus.json', 'data/liturgi.json'];
 
 self.addEventListener('install', e => {
