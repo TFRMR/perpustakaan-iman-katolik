@@ -18,6 +18,16 @@
   const tombolRujukan = buat('1:1');
   kotak.prepend(tombolRujukan);
   let bacaRujukan = localStorage.getItem('pik-rujukan') === '1';
+  // Acak: rujukan dibacakan. Urut (Lanjutkan / Mode Fokus): tidak. Pilihan tiap mode diingat sendiri.
+  let kunciRujukan = 'pik-rujukan';
+  function sesuaikan() {
+    const ayat = document.querySelector('#pik-layar section[data-ayat]');
+    if (!ayat) return;
+    const acak = !ayat.dataset.kitab;   // hanya ayat urut yang membawa nomor kitab
+    kunciRujukan = acak ? 'pik-rujukan-acak' : 'pik-rujukan';
+    bacaRujukan = (localStorage.getItem(kunciRujukan) ?? (acak ? '1' : '0')) === '1';
+    tandaiRujukan();
+  }
   function tandaiRujukan() {
     tombolRujukan.style.textDecoration = bacaRujukan ? 'none' : 'line-through';
     tombolRujukan.style.opacity = bacaRujukan ? '1' : '.65';
@@ -28,7 +38,7 @@
   tandaiRujukan();
   tombolRujukan.onclick = () => {
     bacaRujukan = !bacaRujukan;
-    localStorage.setItem('pik-rujukan', bacaRujukan ? '1' : '0');
+    localStorage.setItem(kunciRujukan, bacaRujukan ? '1' : '0');
     tandaiRujukan();
   };
   document.body.append(kotak);
@@ -44,6 +54,7 @@
   const sekarang = l => l.querySelectorAll('section')[Math.round(l.scrollTop / (l.clientHeight || 1))];
 
   function ucapkan(sec) {
+    sesuaikan();
     const nomor = ++giliran;
     suara.cancel();
     dibacakan = sec;
@@ -105,6 +116,7 @@
   setInterval(() => {
     const l = tampak();
     kotak.style.display = l ? 'flex' : 'none';
+    if (l) sesuaikan();
     if (!aktif) return;
     if (!l) return berhenti();
     const sec = sekarang(l);
