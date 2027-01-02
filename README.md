@@ -16,7 +16,7 @@ Web ringan untuk membaca Kitab Suci, menelusuri dokumen dan ajaran Gereja, dan s
 | Menu | Isi |
 | --- | --- |
 | **Ayat** | Geser ayat ala video pendek (Untuk Anda atau Lanjutkan), suka, komentar, dan dibacakan suara perangkat |
-| **Kitab Suci** | Pilih kitab dan pasal, pencarian toleran salah ketik, bacaan liturgi, ayat harian dan suasana hati, jurnal dan highlight, Mode Fokus, Peta Bacaan |
+| **Kitab Suci** | Pilih kitab dan bab, pencarian toleran salah ketik, bacaan liturgi, ayat harian dan suasana hati, jurnal dan highlight, Mode Fokus, Peta Bacaan |
 | **Dokumen** | Katalog dokumen Gereja dengan tautan sumber, pengantar Wikipedia, dan indeks topik (termasuk AI dan inkulturasi) |
 | **Profil** | Akun username dan PIN, teman, pesan teks, ayat pegangan, intensi doa |
 

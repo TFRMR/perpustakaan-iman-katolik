@@ -164,7 +164,7 @@
     }
     tampilan.push(baris('h2', `${hasil.length} ayat`));
     for (const { a } of hasil.slice(0, 100))
-      tampilan.push(baris('p', a.teks + ' ', `${a.b.name} ${a.pasal}:${a.ayat}`), tombol('Buka pasal', a.b, a.pasal));
+      tampilan.push(baris('p', a.teks + ' ', `${a.b.name} ${a.pasal}:${a.ayat}`), tombol('Buka bab', a.b, a.pasal));
     $('isi').replaceChildren(...tampilan);
   };
 })();

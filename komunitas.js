@@ -190,7 +190,7 @@
       });
       const aksi = el('div', '', 'display:flex;gap:.6rem;margin-top:1.5rem');
       aksi.append(like, btn('Komentar', () => sb ? komentar(ref) : alert('Komunitas belum diatur.')));
-      if (mode === 'acak') aksi.append(btn('Baca pasal', () => slide(idKitab, noPasal)));
+      if (mode === 'acak') aksi.append(btn('Baca bab', () => slide(idKitab, noPasal)));
       sec.append(el('small', ref, 'color:#d9b25a'), el('p', v.text, 'max-width:34rem;max-height:65%;overflow:auto;font-size:clamp(1.2rem,5vw,1.8rem);line-height:1.7'), aksi);
       return sec;
     });

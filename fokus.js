@@ -53,7 +53,7 @@
     const pasal = kitab.chapters[p];
     if (a >= pasal.verses.length) {
       kepala.textContent = `${kitab.name} ${pasal.chapter}`;
-      ayatEl.textContent = p < kitab.chapters.length - 1 ? 'Pasal selesai. Lanjut ke pasal berikutnya?' : 'Kitab selesai. Syukur kepada Allah.';
+      ayatEl.textContent = p < kitab.chapters.length - 1 ? 'Bab selesai. Lanjut ke bab berikutnya?' : 'Kitab selesai. Syukur kepada Allah.';
       return;
     }
     const v = pasal.verses[a];
@@ -192,7 +192,7 @@
     const ayat = objek('pik-ayat');
     const dibaca = k => Math.min(Object.keys(ayat[k] || {}).length, jumlahAyat[k]);
     let total = 0, sudah = 0;
-    const info = buat('p', 'Ketuk kotak untuk melihat keterangan pasal.', 'position:sticky;top:0;padding:.3rem;background:var(--dasar,#0b2119)');
+    const info = buat('p', 'Ketuk kotak untuk melihat keterangan bab.', 'position:sticky;top:0;padding:.3rem;background:var(--dasar,#0b2119)');
     const baris = daftar.map(b => {
       let t = 0, s = 0;
       const wadah = buat('div', '', 'margin:.5rem 0');

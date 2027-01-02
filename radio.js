@@ -14,6 +14,23 @@
   };
   const tombolLaju = buat('1×'), tombol = buat('🔊');
   tombol.setAttribute('aria-label', 'Dengarkan');
+  // Rujukan (kitab, bab, ayat) tidak dibacakan, kecuali tombol ini dinyalakan
+  const tombolRujukan = buat('1:1');
+  kotak.prepend(tombolRujukan);
+  let bacaRujukan = localStorage.getItem('pik-rujukan') === '1';
+  function tandaiRujukan() {
+    tombolRujukan.style.textDecoration = bacaRujukan ? 'none' : 'line-through';
+    tombolRujukan.style.opacity = bacaRujukan ? '1' : '.65';
+    const ket = bacaRujukan ? 'Bab dan ayat dibacakan' : 'Bab dan ayat tidak dibacakan';
+    tombolRujukan.title = ket;
+    tombolRujukan.setAttribute('aria-label', ket);
+  }
+  tandaiRujukan();
+  tombolRujukan.onclick = () => {
+    bacaRujukan = !bacaRujukan;
+    localStorage.setItem('pik-rujukan', bacaRujukan ? '1' : '0');
+    tandaiRujukan();
+  };
   document.body.append(kotak);
 
   let aktif = false, dibacakan = null, calon = null, selesai = false, giliran = 0, kunciLayar;
@@ -32,8 +49,8 @@
     dibacakan = sec;
     selesai = false;
     if (!sec?.dataset.ayat) return;   // layar penutup pasal: tunggu kelompok berikutnya
-    const ref = `${sec.dataset.pasal.replace(/ (\S+)$/, ' pasal $1')} ayat ${sec.dataset.ayat}. `;
-    const teks = ref + sec.querySelector('p').textContent;
+    const ref = `${sec.dataset.pasal.replace(/ (\S+)$/, ' bab $1')} ayat ${sec.dataset.ayat}. `;
+    const teks = (bacaRujukan ? ref : '') + sec.querySelector('p').textContent;
     // Dipotong per kalimat karena sebagian browser memutus ucapan yang panjang
     const potongan = teks.match(/[^.!?;:]+[.!?;:]*/g) || [teks];
     const pilihan = suara.getVoices().find(v => v.lang.toLowerCase().startsWith('id'));
@@ -42,9 +59,18 @@
       u.lang = 'id-ID';
       u.rate = laju;
       if (pilihan) u.voice = pilihan;
-      if (i === potongan.length - 1) u.onend = () => { if (nomor === giliran) selesai = true; };
+      if (i === potongan.length - 1) u.onend = () => { if (nomor === giliran) sambung(); };
       suara.speak(u);
     });
+  }
+
+  let abaikanSampai = 0;
+  function sambung() {
+    const lanjut = dibacakan?.nextElementSibling;
+    if (!lanjut) { selesai = true; return; }
+    abaikanSampai = Date.now() + 1500;   // beri waktu layar bergeser
+    lanjut.scrollIntoView({ behavior: 'smooth' });
+    if (lanjut.dataset.ayat) ucapkan(lanjut);
   }
 
   function berhenti() {
@@ -82,6 +108,7 @@
     if (!aktif) return;
     if (!l) return berhenti();
     const sec = sekarang(l);
+    if (Date.now() < abaikanSampai) return;
     if (sec !== dibacakan) {          // digeser: tunggu sampai posisinya tenang
       if (sec === calon) ucapkan(sec);
       else calon = sec;

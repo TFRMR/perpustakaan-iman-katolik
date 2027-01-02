@@ -32,7 +32,7 @@ async function tampil() {
 
 function isiPasal() {
   const k = daftar.find(b => String(b.id) === $('kitab').value);
-  $('pasal').replaceChildren(...k.chapters.map(n => new Option('Pasal ' + n, n)));
+  $('pasal').replaceChildren(...k.chapters.map(n => new Option('Bab ' + n, n)));
 }
 
 $('kitab').onchange = () => { isiPasal(); tampil(); };
